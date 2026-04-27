@@ -1,0 +1,134 @@
+general:
+  phase: train
+  random_seed: 43
+  epsilon: 0.05
+  epsilon_decay: 1
+  min_epsilon: 0.02
+  begin_time: '2023-10-01 00:00:00'
+  time_stride: 1
+  rounds: 1
+  skip_time: !!python/tuple
+  - 60
+  - 0
+  duration: 1000
+  reward_factors: !!python/tuple
+  - 1
+  - 0.05
+  - 1
+  - 0.1
+  - 0.25
+  print_cycle: 5
+  select_mode: 1
+agent:
+  mode: New_DQN
+  agent_sharing_mode: independent
+  bootstrap_model_path: D:\桌面\毕设材料\iSatCR毕设版\iSatCR-V1-找好看的数据\low_medium_models\low_0.pth
+  independent_model_dir: D:\桌面\毕设材料\iSatCR毕设版\iSatCR-V1-找好看的数据\robustness_runs\model_weights\pgd_level_1_seed_43_independent
+  neighbors_dim: 48
+  edges_dim: 4
+  distance_dim: 4
+  mission_dim: 6
+  current_dim: 3
+  action_dim: 5
+  hidden_dim: 256
+  buffer_length: 500000
+  batch_size: 1024
+  gamma: 0.99
+  q_mask: -1
+  activation: LeakyRelu
+  hidden_layers: 2
+  dueling: true
+  shuffle: true
+  learning_rate: 0.0002
+  repeat: 3
+  UpdateCycle: 30
+  model_path: D:\桌面\毕设材料\iSatCR毕设版\iSatCR-V1-找好看的数据\low_medium_models\low_0.pth
+environment:
+  MissionPossibility:
+  - 0.5
+  - 0.5
+  TrafficProfile: low
+  TrafficProfiles:
+    low:
+      PoissonRate: 45.0
+      MeanIntervalTime: 15.0
+      PacketGenerationInterval: 4.0
+    medium:
+      PoissonRate: 30.0
+      MeanIntervalTime: 30.0
+      PacketGenerationInterval: 2.0
+    high:
+      PoissonRate: 15.0
+      MeanIntervalTime: 45.0
+      PacketGenerationInterval: 1.0
+    burst:
+      PoissonRate: 8.0
+      MeanIntervalTime: 60.0
+      PacketGenerationInterval: 0.5
+  PoissonRate: 30
+  PacketGenerationInterval: 2.0
+  DomputingDemandFactor:
+  - 150
+  - 250
+  DomputingDemandFactor_2:
+  - 300
+  - 500
+  SizeAfterComputingFactor:
+  - 0.08
+  - 0.125
+  SizeAfterComputing_1: 40000.0
+  MeanIntervalTime: 30
+  memory: 12000000000.0
+  ComputingAbility: 50000000000.0
+  TransmissionRate: 1200000000.0
+  DownlinkRate: 3000000000.0
+  DownstreamDelays: 0.0016667
+  PacketSizeRange:
+  - 200000000.0
+  - 600000000.0
+  PacketSizeMean: 400000000
+  PacketSizeStd: 115470000.0
+  StateUpdatePeriod: 0.1
+  StateObservationAttack_level: 1
+  StateObservationAttack_type: pgd
+  visualize: false
+  PrintInfo: false
+  DelCycle: 30
+  SaveLog: false
+  ShowDetail: false
+  DegradedEdgeRatio: 0.05
+  EdgeBandwidthMeanDecreaseRatio: 0.4
+  EdgeBandwidthDecreaseStd: 0.1
+  EdgeDisconnectRatio: 0.3
+  RandomNodesDel: 0
+  ElevationAngle: 45
+  UpdateCycle: 10
+  pole: false
+  ExportPositionData: false
+  PositionDataDir: ./Position_Data
+  PositionDataCacheSize: 0
+  ConstellationConfig: 0
+  SODFilePath: ./Ground_Data/11_ground_stations.txt
+  SaveTrainingData: D:\桌面\毕设材料\iSatCR毕设版\iSatCR-V1-找好看的数据\robustness_runs\logs\seed_43\pgd_level_1.txt
+  SaveActionLog: false
+  StateObservationAttack:
+    enabled: true
+    level: 1
+    attack_type: pgd
+    epsilon: 0.08
+    population: 0
+    generations: 0
+    pgd_steps: 4
+    step_size: 0.025
+    random_restarts: 1
+    random_start: true
+    top_k_targets: 2
+    stop_on_flip: true
+    apply_probability: 0.5
+    gaussian_sigma: 0.04
+    dropout_ratio: 0.3
+    mixed_attack_types:
+    - fgsm
+    - pgd
+    - gaussian
+    - dropout

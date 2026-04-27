@@ -1,23 +1,23 @@
 general:
   phase: "train"
   random_seed: 42
-  epsilon: 0.3
-  epsilon_decay: 0.999
+  epsilon: 0.05
+  epsilon_decay: 1
   min_epsilon: 0.02
   begin_time: "2023-10-01 00:00:00"
   time_stride: 1
   rounds: 1
   skip_time: !!python/tuple [60,0]
-  duration: 400
+  duration: 1000
   reward_factors: !!python/tuple [1,0.05,1,0.1,0.25]
-  print_cycle: 10
+  print_cycle: 5
   select_mode: 1
 
 
 agent:
   mode: "New_DQN"
   agent_sharing_mode: "independent"
-  bootstrap_model_path: '.\low_medium_models\medium_0.pth'
+  bootstrap_model_path: '.\low_medium_models\low_0.pth'
   independent_model_dir: 'D:\桌面\毕设材料\iSatCR毕设版\iSatCR-V1-independent_agent\robustness_runs\model_weights\gaussian_level_1_independent'
   neighbors_dim: 48
   edges_dim: 4
@@ -35,13 +35,13 @@ agent:
   dueling: true
   shuffle: true
   learning_rate: 0.0002
-  repeat: 10
+  repeat: 3
   UpdateCycle: 30
-  model_path: '.\low_medium_models\medium_0.pth'
+  model_path: '.\low_medium_models\low_0.pth'
 
 environment:
   MissionPossibility: [0.5, 0.5]
-  TrafficProfile: "medium"
+  TrafficProfile: "low"
   TrafficProfiles:
     low:
       PoissonRate: 45.0
@@ -76,7 +76,7 @@ environment:
   PacketSizeStd: !!python/float 115.47e6
   StateUpdatePeriod: 0.1
   # 0 关闭攻击；1 开启扰动（固定采用原最高强度）
-  StateObservationAttack_level: 1
+  StateObservationAttack_level: 0
   # 可选: clean / fgsm / pgd / gaussian / dropout / mixed
   StateObservationAttack_type: "gaussian"
   visualize: false
@@ -101,5 +101,5 @@ environment:
   # 0: Delta_18_24_50_1150_5.txt, 1: Delta_22_72_53_550_11.txt, 2: Delta_60_60_58_500_23.txt, 3: Star_10_16_98_600_7.txt, 4: Star_10_6_86_1100_5.txt
   ConstellationConfig: 0
   SODFilePath: "./Ground_Data/11_ground_stations.txt"
-  SaveTrainingData: "gaussian_level_1.txt"
+  SaveTrainingData: "base_model.txt"
   SaveActionLog: false

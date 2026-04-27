@@ -1,5 +1,9 @@
 import math
-import h3
+
+try:
+    import h3
+except ImportError:
+    h3 = None
 
 
 def extract_landmarks(file_path):
@@ -51,6 +55,8 @@ def max_distance(ElevationAngle, orbital_height):
 
 
 def to_h3_index(lat, lon, resolution=0):
+    if h3 is None:
+        raise RuntimeError("h3 is unavailable; use brute-force visibility fallback instead.")
     # return h3.geo_to_h3(lat, lon, resolution)
     # 在新版 h3-py 中，geo_to_h3 已被替换为 latlng_to_cell
     return h3.latlng_to_cell(lat, lon, resolution)
@@ -58,12 +64,52 @@ def to_h3_index(lat, lon, resolution=0):
 
 
 def get_h3_neighbors(h3_index):
+    if h3 is None:
+        raise RuntimeError("h3 is unavailable; use brute-force visibility fallback instead.")
     # return h3.k_ring(h3_index, 1)
     # 在 H3 v4.0+ 中，k_ring 函数已被重命名为 grid_disk
     return h3.grid_disk(h3_index, 1)
 
 
+def get_connections_bruteforce(ground_users, satellites, ElevationAngle):
+    connections = {}
+    if not satellites:
+        return {user_name: [] for user_name in ground_users}
+
+    max_dist = max_distance(ElevationAngle, satellites[next(iter(satellites))]["altitude"])
+    satellite_cartesian = {
+        sat_name: to_cartesian(
+            sat_position["latitude"],
+            sat_position["longitude"],
+            sat_position["altitude"],
+        )
+        for sat_name, sat_position in satellites.items()
+    }
+
+    for user_name, user_position in ground_users.items():
+        user_cartesian = to_cartesian(
+            user_position["latitude"],
+            user_position["longitude"],
+            user_position.get("altitude", 0),
+        )
+        reachable_satellites = []
+        for sat_name, sat_cartesian in satellite_cartesian.items():
+            actual_distance = math.sqrt(
+                (sat_cartesian[0] - user_cartesian[0]) ** 2 +
+                (sat_cartesian[1] - user_cartesian[1]) ** 2 +
+                (sat_cartesian[2] - user_cartesian[2]) ** 2
+            )
+            if actual_distance <= max_dist:
+                reachable_satellites.append(sat_name)
+        connections[user_name] = reachable_satellites
+
+    return connections
+
+
 def get_connections_h3(ground_users, satellites, ElevationAngle):
+    if h3 is None:
+        return get_connections_bruteforce(ground_users, satellites, ElevationAngle)
+
     connections = {}
     cell_satellites = {}
 

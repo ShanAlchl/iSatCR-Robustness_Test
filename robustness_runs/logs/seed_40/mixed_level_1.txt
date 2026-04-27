@@ -1,0 +1,4200 @@
+====== step 5 ======
+====== 2026-04-26 13:51:33 ======
+PacketLossRate: None
+NetworkThroughput: 0.000 Mbps
+BandwidthUtilization: 0.01%
+AvgPacketNodeVisits: 1.231
+CumulativeReward: -0.037346
+AverageInferenceTime: 0.422 ms
+AverageE2eDelay: None
+AverageHopCount: None
+AverageComputingRatio: 0.60%
+ComputingWaitingTime: None
+AverageEndingReward: None
+StateAttackApplyCount: 6
+StateAttackApplyRate: 37.50%
+StateAttackDecisionBiasRate: 33.33%
+StateAttackTargetHitRate: 33.33%
+StateAttackAvgPolicyValueDrop: 0.004057
+StateAttackAvgTargetValueGap: 0.009033
+StateAttackAvgPerturbationL2: 0.962008
+StateAttackAvgPerturbationLInf: 0.619576
+====== step 10 ======
+====== 2026-04-26 13:51:35 ======
+PacketLossRate: 5.56%
+NetworkThroughput: 231.977 Mbps
+BandwidthUtilization: 0.12%
+AvgPacketNodeVisits: 7.018
+CumulativeReward: 5.269326
+AverageInferenceTime: 0.132 ms
+AverageE2eDelay: 2.372 seconds
+AverageHopCount: 8.324 hops
+AverageComputingRatio: 5.37%
+ComputingWaitingTime: 2.075 seconds
+AverageEndingReward: 0.7951546697832627
+StateAttackApplyCount: 232
+StateAttackApplyRate: 53.46%
+StateAttackDecisionBiasRate: 62.50%
+StateAttackTargetHitRate: 30.17%
+StateAttackAvgPolicyValueDrop: 0.015528
+StateAttackAvgTargetValueGap: 0.011321
+StateAttackAvgPerturbationL2: 0.806691
+StateAttackAvgPerturbationLInf: 0.410681
+====== step 15 ======
+====== 2026-04-26 13:51:37 ======
+PacketLossRate: 10.00%
+NetworkThroughput: 297.887 Mbps
+BandwidthUtilization: 0.26%
+AvgPacketNodeVisits: 9.376
+CumulativeReward: 5.691971
+AverageInferenceTime: 0.123 ms
+AverageE2eDelay: 2.302 seconds
+AverageHopCount: 9.905 hops
+AverageComputingRatio: 8.75%
+ComputingWaitingTime: 1.983 seconds
+AverageEndingReward: 0.8210880387887514
+StateAttackApplyCount: 426
+StateAttackApplyRate: 49.53%
+StateAttackDecisionBiasRate: 64.79%
+StateAttackTargetHitRate: 29.58%
+StateAttackAvgPolicyValueDrop: 0.015477
+StateAttackAvgTargetValueGap: 0.016893
+StateAttackAvgPerturbationL2: 0.696520
+StateAttackAvgPerturbationLInf: 0.340026
+====== step 20 ======
+====== 2026-04-26 13:51:40 ======
+PacketLossRate: 6.45%
+NetworkThroughput: 403.445 Mbps
+BandwidthUtilization: 0.27%
+AvgPacketNodeVisits: 10.898
+CumulativeReward: 5.680235
+AverageInferenceTime: 0.126 ms
+AverageE2eDelay: 2.807 seconds
+AverageHopCount: 8.966 hops
+AverageComputingRatio: 10.00%
+ComputingWaitingTime: 2.467 seconds
+AverageEndingReward: 0.8264896248843211
+StateAttackApplyCount: 517
+StateAttackApplyRate: 49.38%
+StateAttackDecisionBiasRate: 68.28%
+StateAttackTargetHitRate: 33.27%
+StateAttackAvgPolicyValueDrop: 0.014460
+StateAttackAvgTargetValueGap: 0.016859
+StateAttackAvgPerturbationL2: 0.750842
+StateAttackAvgPerturbationLInf: 0.355057
+====== step 25 ======
+====== 2026-04-26 13:51:43 ======
+PacketLossRate: 8.25%
+NetworkThroughput: 337.109 Mbps
+BandwidthUtilization: 0.29%
+AvgPacketNodeVisits: 8.339
+CumulativeReward: 9.846579
+AverageInferenceTime: 0.124 ms
+AverageE2eDelay: 2.723 seconds
+AverageHopCount: 9.000 hops
+AverageComputingRatio: 11.39%
+ComputingWaitingTime: 2.382 seconds
+AverageEndingReward: 0.8407965462289304
+StateAttackApplyCount: 485
+StateAttackApplyRate: 48.65%
+StateAttackDecisionBiasRate: 66.60%
+StateAttackTargetHitRate: 33.20%
+StateAttackAvgPolicyValueDrop: 0.014359
+StateAttackAvgTargetValueGap: 0.017774
+StateAttackAvgPerturbationL2: 0.756901
+StateAttackAvgPerturbationLInf: 0.371030
+====== step 30 ======
+====== 2026-04-26 13:51:46 ======
+PacketLossRate: 9.35%
+NetworkThroughput: 433.327 Mbps
+BandwidthUtilization: 0.36%
+AvgPacketNodeVisits: 9.368
+CumulativeReward: 6.710960
+AverageInferenceTime: 0.126 ms
+AverageE2eDelay: 2.695 seconds
+AverageHopCount: 9.237 hops
+AverageComputingRatio: 12.36%
+ComputingWaitingTime: 2.384 seconds
+AverageEndingReward: 0.8351193647509733
+StateAttackApplyCount: 598
+StateAttackApplyRate: 50.13%
+StateAttackDecisionBiasRate: 64.88%
+StateAttackTargetHitRate: 24.92%
+StateAttackAvgPolicyValueDrop: 0.014354
+StateAttackAvgTargetValueGap: 0.015789
+StateAttackAvgPerturbationL2: 0.787976
+StateAttackAvgPerturbationLInf: 0.382855
+====== step 35 ======
+====== 2026-04-26 13:51:50 ======
+PacketLossRate: 18.49%
+NetworkThroughput: 349.350 Mbps
+BandwidthUtilization: 0.38%
+AvgPacketNodeVisits: 8.957
+CumulativeReward: 4.690978
+AverageInferenceTime: 0.120 ms
+AverageE2eDelay: 2.753 seconds
+AverageHopCount: 9.196 hops
+AverageComputingRatio: 15.37%
+ComputingWaitingTime: 2.394 seconds
+AverageEndingReward: 0.8012059579139843
+StateAttackApplyCount: 675
+StateAttackApplyRate: 49.63%
+StateAttackDecisionBiasRate: 66.07%
+StateAttackTargetHitRate: 33.48%
+StateAttackAvgPolicyValueDrop: 0.017921
+StateAttackAvgTargetValueGap: 0.019275
+StateAttackAvgPerturbationL2: 0.762407
+StateAttackAvgPerturbationLInf: 0.359231
+====== step 40 ======
+====== 2026-04-26 13:51:53 ======
+PacketLossRate: 22.45%
+NetworkThroughput: 432.810 Mbps
+BandwidthUtilization: 0.41%
+AvgPacketNodeVisits: 11.130
+CumulativeReward: 7.888165
+AverageInferenceTime: 0.116 ms
+AverageE2eDelay: 2.851 seconds
+AverageHopCount: 8.921 hops
+AverageComputingRatio: 16.25%
+ComputingWaitingTime: 2.561 seconds
+AverageEndingReward: 0.8051347203173899
+StateAttackApplyCount: 789
+StateAttackApplyRate: 50.19%
+StateAttackDecisionBiasRate: 60.33%
+StateAttackTargetHitRate: 26.62%
+StateAttackAvgPolicyValueDrop: 0.012867
+StateAttackAvgTargetValueGap: 0.016356
+StateAttackAvgPerturbationL2: 0.787688
+StateAttackAvgPerturbationLInf: 0.384756
+====== step 45 ======
+====== 2026-04-26 13:51:57 ======
+PacketLossRate: 17.78%
+NetworkThroughput: 392.376 Mbps
+BandwidthUtilization: 0.44%
+AvgPacketNodeVisits: 10.275
+CumulativeReward: 4.714050
+AverageInferenceTime: 0.118 ms
+AverageE2eDelay: 3.002 seconds
+AverageHopCount: 9.270 hops
+AverageComputingRatio: 15.83%
+ComputingWaitingTime: 2.659 seconds
+AverageEndingReward: 0.7714967589993278
+StateAttackApplyCount: 782
+StateAttackApplyRate: 51.14%
+StateAttackDecisionBiasRate: 63.04%
+StateAttackTargetHitRate: 31.07%
+StateAttackAvgPolicyValueDrop: 0.023223
+StateAttackAvgTargetValueGap: 0.026964
+StateAttackAvgPerturbationL2: 0.806680
+StateAttackAvgPerturbationLInf: 0.390940
+====== step 50 ======
+====== 2026-04-26 13:52:00 ======
+PacketLossRate: 22.48%
+NetworkThroughput: 333.015 Mbps
+BandwidthUtilization: 0.42%
+AvgPacketNodeVisits: 9.723
+CumulativeReward: 5.351606
+AverageInferenceTime: 0.123 ms
+AverageE2eDelay: 2.944 seconds
+AverageHopCount: 9.630 hops
+AverageComputingRatio: 14.58%
+ComputingWaitingTime: 2.569 seconds
+AverageEndingReward: 0.8113227931547877
+StateAttackApplyCount: 676
+StateAttackApplyRate: 49.56%
+StateAttackDecisionBiasRate: 64.50%
+StateAttackTargetHitRate: 31.36%
+StateAttackAvgPolicyValueDrop: 0.015583
+StateAttackAvgTargetValueGap: 0.017157
+StateAttackAvgPerturbationL2: 0.772381
+StateAttackAvgPerturbationLInf: 0.362062
+====== step 55 ======
+====== 2026-04-26 13:52:03 ======
+PacketLossRate: 31.36%
+NetworkThroughput: 249.311 Mbps
+BandwidthUtilization: 0.35%
+AvgPacketNodeVisits: 10.586
+CumulativeReward: 3.853469
+AverageInferenceTime: 0.142 ms
+AverageE2eDelay: 3.021 seconds
+AverageHopCount: 8.605 hops
+AverageComputingRatio: 14.35%
+ComputingWaitingTime: 2.638 seconds
+AverageEndingReward: 0.7118715365807631
+StateAttackApplyCount: 628
+StateAttackApplyRate: 50.00%
+StateAttackDecisionBiasRate: 63.06%
+StateAttackTargetHitRate: 28.18%
+StateAttackAvgPolicyValueDrop: 0.016644
+StateAttackAvgTargetValueGap: 0.015026
+StateAttackAvgPerturbationL2: 0.783942
+StateAttackAvgPerturbationLInf: 0.383946
+====== step 60 ======
+====== 2026-04-26 13:52:06 ======
+PacketLossRate: 20.97%
+NetworkThroughput: 447.899 Mbps
+BandwidthUtilization: 0.47%
+AvgPacketNodeVisits: 12.077
+CumulativeReward: 0.836325
+AverageInferenceTime: 0.144 ms
+AverageE2eDelay: 2.861 seconds
+AverageHopCount: 8.888 hops
+AverageComputingRatio: 12.64%
+ComputingWaitingTime: 2.440 seconds
+AverageEndingReward: 0.7212642460582445
+StateAttackApplyCount: 790
+StateAttackApplyRate: 52.28%
+StateAttackDecisionBiasRate: 64.94%
+StateAttackTargetHitRate: 34.56%
+StateAttackAvgPolicyValueDrop: 0.017254
+StateAttackAvgTargetValueGap: 0.018725
+StateAttackAvgPerturbationL2: 0.746987
+StateAttackAvgPerturbationLInf: 0.345119
+====== step 65 ======
+====== 2026-04-26 13:52:10 ======
+PacketLossRate: 8.49%
+NetworkThroughput: 473.286 Mbps
+BandwidthUtilization: 0.38%
+AvgPacketNodeVisits: 9.197
+CumulativeReward: 3.639326
+AverageInferenceTime: 0.151 ms
+AverageE2eDelay: 2.673 seconds
+AverageHopCount: 9.309 hops
+AverageComputingRatio: 12.45%
+ComputingWaitingTime: 2.274 seconds
+AverageEndingReward: 0.7943987713879319
+StateAttackApplyCount: 565
+StateAttackApplyRate: 48.17%
+StateAttackDecisionBiasRate: 62.30%
+StateAttackTargetHitRate: 33.63%
+StateAttackAvgPolicyValueDrop: 0.020650
+StateAttackAvgTargetValueGap: 0.018930
+StateAttackAvgPerturbationL2: 0.772987
+StateAttackAvgPerturbationLInf: 0.371913
+====== step 70 ======
+====== 2026-04-26 13:52:14 ======
+PacketLossRate: 8.13%
+NetworkThroughput: 522.716 Mbps
+BandwidthUtilization: 0.44%
+AvgPacketNodeVisits: 12.016
+CumulativeReward: 5.874891
+AverageInferenceTime: 0.142 ms
+AverageE2eDelay: 2.862 seconds
+AverageHopCount: 9.832 hops
+AverageComputingRatio: 13.66%
+ComputingWaitingTime: 2.502 seconds
+AverageEndingReward: 0.7797978572859446
+StateAttackApplyCount: 770
+StateAttackApplyRate: 48.77%
+StateAttackDecisionBiasRate: 65.19%
+StateAttackTargetHitRate: 32.08%
+StateAttackAvgPolicyValueDrop: 0.018373
+StateAttackAvgTargetValueGap: 0.017820
+StateAttackAvgPerturbationL2: 0.743189
+StateAttackAvgPerturbationLInf: 0.352070
+====== step 75 ======
+====== 2026-04-26 13:52:17 ======
+PacketLossRate: 4.76%
+NetworkThroughput: 585.562 Mbps
+BandwidthUtilization: 0.41%
+AvgPacketNodeVisits: 12.284
+CumulativeReward: 7.047331
+AverageInferenceTime: 0.151 ms
+AverageE2eDelay: 2.762 seconds
+AverageHopCount: 10.000 hops
+AverageComputingRatio: 12.69%
+ComputingWaitingTime: 2.375 seconds
+AverageEndingReward: 0.7882814732843381
+StateAttackApplyCount: 778
+StateAttackApplyRate: 50.32%
+StateAttackDecisionBiasRate: 64.40%
+StateAttackTargetHitRate: 32.39%
+StateAttackAvgPolicyValueDrop: 0.016292
+StateAttackAvgTargetValueGap: 0.016753
+StateAttackAvgPerturbationL2: 0.721823
+StateAttackAvgPerturbationLInf: 0.327198
+====== step 80 ======
+====== 2026-04-26 13:52:21 ======
+PacketLossRate: 13.11%
+NetworkThroughput: 615.118 Mbps
+BandwidthUtilization: 0.43%
+AvgPacketNodeVisits: 11.238
+CumulativeReward: 8.264654
+AverageInferenceTime: 0.148 ms
+AverageE2eDelay: 2.585 seconds
+AverageHopCount: 10.198 hops
+AverageComputingRatio: 13.43%
+ComputingWaitingTime: 2.215 seconds
+AverageEndingReward: 0.7523898292676426
+StateAttackApplyCount: 810
+StateAttackApplyRate: 51.72%
+StateAttackDecisionBiasRate: 64.07%
+StateAttackTargetHitRate: 31.36%
+StateAttackAvgPolicyValueDrop: 0.022921
+StateAttackAvgTargetValueGap: 0.025275
+StateAttackAvgPerturbationL2: 0.786731
+StateAttackAvgPerturbationLInf: 0.376895
+====== step 85 ======
+====== 2026-04-26 13:52:24 ======
+PacketLossRate: 6.82%
+NetworkThroughput: 560.712 Mbps
+BandwidthUtilization: 0.41%
+AvgPacketNodeVisits: 10.127
+CumulativeReward: 6.048066
+AverageInferenceTime: 0.149 ms
+AverageE2eDelay: 2.812 seconds
+AverageHopCount: 8.772 hops
+AverageComputingRatio: 14.35%
+ComputingWaitingTime: 2.461 seconds
+AverageEndingReward: 0.8030321311680367
+StateAttackApplyCount: 739
+StateAttackApplyRate: 49.90%
+StateAttackDecisionBiasRate: 63.60%
+StateAttackTargetHitRate: 28.82%
+StateAttackAvgPolicyValueDrop: 0.016402
+StateAttackAvgTargetValueGap: 0.019749
+StateAttackAvgPerturbationL2: 0.758127
+StateAttackAvgPerturbationLInf: 0.364607
+====== step 90 ======
+====== 2026-04-26 13:52:28 ======
+PacketLossRate: 7.87%
+NetworkThroughput: 603.564 Mbps
+BandwidthUtilization: 0.39%
+AvgPacketNodeVisits: 11.008
+CumulativeReward: 6.968547
+AverageInferenceTime: 0.148 ms
+AverageE2eDelay: 2.694 seconds
+AverageHopCount: 9.077 hops
+AverageComputingRatio: 12.87%
+ComputingWaitingTime: 2.309 seconds
+AverageEndingReward: 0.7802083951179831
+StateAttackApplyCount: 722
+StateAttackApplyRate: 49.86%
+StateAttackDecisionBiasRate: 62.05%
+StateAttackTargetHitRate: 28.67%
+StateAttackAvgPolicyValueDrop: 0.021200
+StateAttackAvgTargetValueGap: 0.022630
+StateAttackAvgPerturbationL2: 0.816490
+StateAttackAvgPerturbationLInf: 0.392024
+====== step 95 ======
+====== 2026-04-26 13:52:32 ======
+PacketLossRate: 12.00%
+NetworkThroughput: 415.653 Mbps
+BandwidthUtilization: 0.42%
+AvgPacketNodeVisits: 9.402
+CumulativeReward: 7.076377
+AverageInferenceTime: 0.147 ms
+AverageE2eDelay: 2.683 seconds
+AverageHopCount: 8.527 hops
+AverageComputingRatio: 14.49%
+ComputingWaitingTime: 2.414 seconds
+AverageEndingReward: 0.8204270404078825
+StateAttackApplyCount: 684
+StateAttackApplyRate: 50.63%
+StateAttackDecisionBiasRate: 63.01%
+StateAttackTargetHitRate: 27.78%
+StateAttackAvgPolicyValueDrop: 0.015234
+StateAttackAvgTargetValueGap: 0.018132
+StateAttackAvgPerturbationL2: 0.772543
+StateAttackAvgPerturbationLInf: 0.373985
+====== step 100 ======
+====== 2026-04-26 13:52:36 ======
+PacketLossRate: 7.52%
+NetworkThroughput: 457.217 Mbps
+BandwidthUtilization: 0.43%
+AvgPacketNodeVisits: 9.741
+CumulativeReward: 8.170197
+AverageInferenceTime: 0.151 ms
+AverageE2eDelay: 2.786 seconds
+AverageHopCount: 8.862 hops
+AverageComputingRatio: 15.93%
+ComputingWaitingTime: 2.430 seconds
+AverageEndingReward: 0.7953711009749265
+StateAttackApplyCount: 787
+StateAttackApplyRate: 51.91%
+StateAttackDecisionBiasRate: 65.31%
+StateAttackTargetHitRate: 29.22%
+StateAttackAvgPolicyValueDrop: 0.016890
+StateAttackAvgTargetValueGap: 0.016951
+StateAttackAvgPerturbationL2: 0.744588
+StateAttackAvgPerturbationLInf: 0.367581
+====== step 105 ======
+====== 2026-04-26 13:52:39 ======
+PacketLossRate: 14.97%
+NetworkThroughput: 559.375 Mbps
+BandwidthUtilization: 0.45%
+AvgPacketNodeVisits: 10.525
+CumulativeReward: 4.419243
+AverageInferenceTime: 0.154 ms
+AverageE2eDelay: 2.781 seconds
+AverageHopCount: 8.808 hops
+AverageComputingRatio: 15.69%
+ComputingWaitingTime: 2.424 seconds
+AverageEndingReward: 0.8041471256872088
+StateAttackApplyCount: 815
+StateAttackApplyRate: 51.32%
+StateAttackDecisionBiasRate: 65.77%
+StateAttackTargetHitRate: 30.43%
+StateAttackAvgPolicyValueDrop: 0.018337
+StateAttackAvgTargetValueGap: 0.018992
+StateAttackAvgPerturbationL2: 0.735089
+StateAttackAvgPerturbationLInf: 0.358080
+====== step 110 ======
+====== 2026-04-26 13:52:43 ======
+PacketLossRate: 11.03%
+NetworkThroughput: 586.780 Mbps
+BandwidthUtilization: 0.40%
+AvgPacketNodeVisits: 11.169
+CumulativeReward: 9.623540
+AverageInferenceTime: 0.151 ms
+AverageE2eDelay: 2.745 seconds
+AverageHopCount: 8.818 hops
+AverageComputingRatio: 14.21%
+ComputingWaitingTime: 2.400 seconds
+AverageEndingReward: 0.7631135289864237
+StateAttackApplyCount: 786
+StateAttackApplyRate: 49.97%
+StateAttackDecisionBiasRate: 61.32%
+StateAttackTargetHitRate: 29.01%
+StateAttackAvgPolicyValueDrop: 0.015028
+StateAttackAvgTargetValueGap: 0.016772
+StateAttackAvgPerturbationL2: 0.796411
+StateAttackAvgPerturbationLInf: 0.384081
+====== step 115 ======
+====== 2026-04-26 13:52:47 ======
+PacketLossRate: 13.49%
+NetworkThroughput: 402.716 Mbps
+BandwidthUtilization: 0.39%
+AvgPacketNodeVisits: 10.549
+CumulativeReward: 6.198101
+AverageInferenceTime: 0.154 ms
+AverageE2eDelay: 2.624 seconds
+AverageHopCount: 8.569 hops
+AverageComputingRatio: 13.75%
+ComputingWaitingTime: 2.315 seconds
+AverageEndingReward: 0.8123778974947845
+StateAttackApplyCount: 708
+StateAttackApplyRate: 50.72%
+StateAttackDecisionBiasRate: 63.56%
+StateAttackTargetHitRate: 30.51%
+StateAttackAvgPolicyValueDrop: 0.019415
+StateAttackAvgTargetValueGap: 0.017736
+StateAttackAvgPerturbationL2: 0.820506
+StateAttackAvgPerturbationLInf: 0.397010
+====== step 120 ======
+====== 2026-04-26 13:52:51 ======
+PacketLossRate: 12.31%
+NetworkThroughput: 514.924 Mbps
+BandwidthUtilization: 0.47%
+AvgPacketNodeVisits: 10.043
+CumulativeReward: 6.646348
+AverageInferenceTime: 0.144 ms
+AverageE2eDelay: 2.747 seconds
+AverageHopCount: 9.728 hops
+AverageComputingRatio: 14.81%
+ComputingWaitingTime: 2.355 seconds
+AverageEndingReward: 0.8266959914768777
+StateAttackApplyCount: 769
+StateAttackApplyRate: 50.26%
+StateAttackDecisionBiasRate: 63.59%
+StateAttackTargetHitRate: 27.83%
+StateAttackAvgPolicyValueDrop: 0.016490
+StateAttackAvgTargetValueGap: 0.019622
+StateAttackAvgPerturbationL2: 0.775865
+StateAttackAvgPerturbationLInf: 0.370333
+====== step 125 ======
+====== 2026-04-26 13:52:55 ======
+PacketLossRate: 10.64%
+NetworkThroughput: 523.389 Mbps
+BandwidthUtilization: 0.49%
+AvgPacketNodeVisits: 9.088
+CumulativeReward: 6.581615
+AverageInferenceTime: 0.153 ms
+AverageE2eDelay: 2.863 seconds
+AverageHopCount: 8.738 hops
+AverageComputingRatio: 15.32%
+ComputingWaitingTime: 2.486 seconds
+AverageEndingReward: 0.8256597465947079
+StateAttackApplyCount: 725
+StateAttackApplyRate: 49.59%
+StateAttackDecisionBiasRate: 61.38%
+StateAttackTargetHitRate: 28.00%
+StateAttackAvgPolicyValueDrop: 0.015665
+StateAttackAvgTargetValueGap: 0.017765
+StateAttackAvgPerturbationL2: 0.757051
+StateAttackAvgPerturbationLInf: 0.367342
+====== step 130 ======
+====== 2026-04-26 13:52:58 ======
+PacketLossRate: 14.69%
+NetworkThroughput: 585.764 Mbps
+BandwidthUtilization: 0.48%
+AvgPacketNodeVisits: 9.718
+CumulativeReward: 5.242036
+AverageInferenceTime: 0.147 ms
+AverageE2eDelay: 2.859 seconds
+AverageHopCount: 9.148 hops
+AverageComputingRatio: 16.34%
+ComputingWaitingTime: 2.474 seconds
+AverageEndingReward: 0.8162087136443337
+StateAttackApplyCount: 774
+StateAttackApplyRate: 49.30%
+StateAttackDecisionBiasRate: 65.37%
+StateAttackTargetHitRate: 31.65%
+StateAttackAvgPolicyValueDrop: 0.014166
+StateAttackAvgTargetValueGap: 0.020130
+StateAttackAvgPerturbationL2: 0.750614
+StateAttackAvgPerturbationLInf: 0.344600
+====== step 135 ======
+====== 2026-04-26 13:53:02 ======
+PacketLossRate: 13.70%
+NetworkThroughput: 478.997 Mbps
+BandwidthUtilization: 0.49%
+AvgPacketNodeVisits: 10.592
+CumulativeReward: 7.717597
+AverageInferenceTime: 0.143 ms
+AverageE2eDelay: 2.756 seconds
+AverageHopCount: 8.460 hops
+AverageComputingRatio: 15.83%
+ComputingWaitingTime: 2.431 seconds
+AverageEndingReward: 0.7851978877637757
+StateAttackApplyCount: 828
+StateAttackApplyRate: 50.80%
+StateAttackDecisionBiasRate: 65.82%
+StateAttackTargetHitRate: 29.47%
+StateAttackAvgPolicyValueDrop: 0.021706
+StateAttackAvgTargetValueGap: 0.020833
+StateAttackAvgPerturbationL2: 0.779741
+StateAttackAvgPerturbationLInf: 0.369484
+====== step 140 ======
+====== 2026-04-26 13:53:06 ======
+PacketLossRate: 11.54%
+NetworkThroughput: 629.826 Mbps
+BandwidthUtilization: 0.47%
+AvgPacketNodeVisits: 8.693
+CumulativeReward: 10.963672
+AverageInferenceTime: 0.148 ms
+AverageE2eDelay: 2.840 seconds
+AverageHopCount: 8.601 hops
+AverageComputingRatio: 16.30%
+ComputingWaitingTime: 2.457 seconds
+AverageEndingReward: 0.8222571066064188
+StateAttackApplyCount: 780
+StateAttackApplyRate: 49.34%
+StateAttackDecisionBiasRate: 63.21%
+StateAttackTargetHitRate: 28.85%
+StateAttackAvgPolicyValueDrop: 0.017436
+StateAttackAvgTargetValueGap: 0.018419
+StateAttackAvgPerturbationL2: 0.766619
+StateAttackAvgPerturbationLInf: 0.367768
+====== step 145 ======
+====== 2026-04-26 13:53:10 ======
+PacketLossRate: 12.79%
+NetworkThroughput: 769.496 Mbps
+BandwidthUtilization: 0.61%
+AvgPacketNodeVisits: 11.673
+CumulativeReward: 5.339572
+AverageInferenceTime: 0.114 ms
+AverageE2eDelay: 2.742 seconds
+AverageHopCount: 9.207 hops
+AverageComputingRatio: 18.15%
+ComputingWaitingTime: 2.378 seconds
+AverageEndingReward: 0.7476276138649014
+StateAttackApplyCount: 1055
+StateAttackApplyRate: 50.82%
+StateAttackDecisionBiasRate: 68.06%
+StateAttackTargetHitRate: 34.31%
+StateAttackAvgPolicyValueDrop: 0.020368
+StateAttackAvgTargetValueGap: 0.024232
+StateAttackAvgPerturbationL2: 0.728887
+StateAttackAvgPerturbationLInf: 0.341716
+====== step 150 ======
+====== 2026-04-26 13:53:13 ======
+PacketLossRate: 10.60%
+NetworkThroughput: 493.780 Mbps
+BandwidthUtilization: 0.48%
+AvgPacketNodeVisits: 11.762
+CumulativeReward: 6.891283
+AverageInferenceTime: 0.111 ms
+AverageE2eDelay: 2.825 seconds
+AverageHopCount: 10.385 hops
+AverageComputingRatio: 16.16%
+ComputingWaitingTime: 2.425 seconds
+AverageEndingReward: 0.8438401280619123
+StateAttackApplyCount: 916
+StateAttackApplyRate: 50.41%
+StateAttackDecisionBiasRate: 64.85%
+StateAttackTargetHitRate: 32.10%
+StateAttackAvgPolicyValueDrop: 0.014344
+StateAttackAvgTargetValueGap: 0.013558
+StateAttackAvgPerturbationL2: 0.773451
+StateAttackAvgPerturbationLInf: 0.363991
+====== step 155 ======
+====== 2026-04-26 13:53:17 ======
+PacketLossRate: 7.05%
+NetworkThroughput: 540.680 Mbps
+BandwidthUtilization: 0.46%
+AvgPacketNodeVisits: 10.642
+CumulativeReward: 5.623255
+AverageInferenceTime: 0.114 ms
+AverageE2eDelay: 2.706 seconds
+AverageHopCount: 9.379 hops
+AverageComputingRatio: 16.25%
+ComputingWaitingTime: 2.363 seconds
+AverageEndingReward: 0.8243104439424026
+StateAttackApplyCount: 857
+StateAttackApplyRate: 48.92%
+StateAttackDecisionBiasRate: 62.89%
+StateAttackTargetHitRate: 28.70%
+StateAttackAvgPolicyValueDrop: 0.015699
+StateAttackAvgTargetValueGap: 0.019246
+StateAttackAvgPerturbationL2: 0.781064
+StateAttackAvgPerturbationLInf: 0.368343
+====== step 160 ======
+====== 2026-04-26 13:53:22 ======
+PacketLossRate: 6.96%
+NetworkThroughput: 708.164 Mbps
+BandwidthUtilization: 0.53%
+AvgPacketNodeVisits: 10.067
+CumulativeReward: 7.141422
+AverageInferenceTime: 0.104 ms
+AverageE2eDelay: 2.734 seconds
+AverageHopCount: 8.741 hops
+AverageComputingRatio: 16.67%
+ComputingWaitingTime: 2.364 seconds
+AverageEndingReward: 0.801975456175437
+StateAttackApplyCount: 941
+StateAttackApplyRate: 52.34%
+StateAttackDecisionBiasRate: 66.21%
+StateAttackTargetHitRate: 32.41%
+StateAttackAvgPolicyValueDrop: 0.018747
+StateAttackAvgTargetValueGap: 0.015512
+StateAttackAvgPerturbationL2: 0.725349
+StateAttackAvgPerturbationLInf: 0.337451
+====== step 165 ======
+====== 2026-04-26 13:53:25 ======
+PacketLossRate: 7.91%
+NetworkThroughput: 748.596 Mbps
+BandwidthUtilization: 0.53%
+AvgPacketNodeVisits: 11.423
+CumulativeReward: 6.257522
+AverageInferenceTime: 0.135 ms
+AverageE2eDelay: 2.838 seconds
+AverageHopCount: 8.977 hops
+AverageComputingRatio: 14.35%
+ComputingWaitingTime: 2.423 seconds
+AverageEndingReward: 0.8124386778157004
+StateAttackApplyCount: 785
+StateAttackApplyRate: 51.21%
+StateAttackDecisionBiasRate: 63.95%
+StateAttackTargetHitRate: 30.06%
+StateAttackAvgPolicyValueDrop: 0.015538
+StateAttackAvgTargetValueGap: 0.016169
+StateAttackAvgPerturbationL2: 0.788277
+StateAttackAvgPerturbationLInf: 0.374320
+====== step 170 ======
+====== 2026-04-26 13:53:28 ======
+PacketLossRate: 9.45%
+NetworkThroughput: 618.067 Mbps
+BandwidthUtilization: 0.38%
+AvgPacketNodeVisits: 11.008
+CumulativeReward: 6.558234
+AverageInferenceTime: 0.152 ms
+AverageE2eDelay: 2.541 seconds
+AverageHopCount: 9.322 hops
+AverageComputingRatio: 13.01%
+ComputingWaitingTime: 2.153 seconds
+AverageEndingReward: 0.7778004915173391
+StateAttackApplyCount: 780
+StateAttackApplyRate: 52.31%
+StateAttackDecisionBiasRate: 64.74%
+StateAttackTargetHitRate: 29.10%
+StateAttackAvgPolicyValueDrop: 0.019362
+StateAttackAvgTargetValueGap: 0.019549
+StateAttackAvgPerturbationL2: 0.739134
+StateAttackAvgPerturbationLInf: 0.348237
+====== step 175 ======
+====== 2026-04-26 13:53:32 ======
+PacketLossRate: 12.70%
+NetworkThroughput: 577.848 Mbps
+BandwidthUtilization: 0.41%
+AvgPacketNodeVisits: 10.066
+CumulativeReward: 3.319548
+AverageInferenceTime: 0.152 ms
+AverageE2eDelay: 2.691 seconds
+AverageHopCount: 8.782 hops
+AverageComputingRatio: 13.84%
+ComputingWaitingTime: 2.341 seconds
+AverageEndingReward: 0.7850089532372052
+StateAttackApplyCount: 730
+StateAttackApplyRate: 49.03%
+StateAttackDecisionBiasRate: 63.70%
+StateAttackTargetHitRate: 33.56%
+StateAttackAvgPolicyValueDrop: 0.017450
+StateAttackAvgTargetValueGap: 0.020712
+StateAttackAvgPerturbationL2: 0.749102
+StateAttackAvgPerturbationLInf: 0.357143
+====== step 180 ======
+====== 2026-04-26 13:53:36 ======
+PacketLossRate: 8.55%
+NetworkThroughput: 616.909 Mbps
+BandwidthUtilization: 0.43%
+AvgPacketNodeVisits: 9.673
+CumulativeReward: 7.690547
+AverageInferenceTime: 0.134 ms
+AverageE2eDelay: 2.535 seconds
+AverageHopCount: 8.496 hops
+AverageComputingRatio: 15.19%
+ComputingWaitingTime: 2.199 seconds
+AverageEndingReward: 0.8158166182749904
+StateAttackApplyCount: 776
+StateAttackApplyRate: 47.93%
+StateAttackDecisionBiasRate: 62.50%
+StateAttackTargetHitRate: 27.58%
+StateAttackAvgPolicyValueDrop: 0.016458
+StateAttackAvgTargetValueGap: 0.019567
+StateAttackAvgPerturbationL2: 0.806507
+StateAttackAvgPerturbationLInf: 0.378891
+====== step 185 ======
+====== 2026-04-26 13:53:40 ======
+PacketLossRate: 18.06%
+NetworkThroughput: 673.542 Mbps
+BandwidthUtilization: 0.58%
+AvgPacketNodeVisits: 10.220
+CumulativeReward: 4.616290
+AverageInferenceTime: 0.154 ms
+AverageE2eDelay: 2.549 seconds
+AverageHopCount: 8.525 hops
+AverageComputingRatio: 17.08%
+ComputingWaitingTime: 2.206 seconds
+AverageEndingReward: 0.7330414569947493
+StateAttackApplyCount: 902
+StateAttackApplyRate: 51.75%
+StateAttackDecisionBiasRate: 63.97%
+StateAttackTargetHitRate: 30.60%
+StateAttackAvgPolicyValueDrop: 0.018236
+StateAttackAvgTargetValueGap: 0.027264
+StateAttackAvgPerturbationL2: 0.816563
+StateAttackAvgPerturbationLInf: 0.388046
+====== step 190 ======
+====== 2026-04-26 13:53:45 ======
+PacketLossRate: 12.05%
+NetworkThroughput: 814.409 Mbps
+BandwidthUtilization: 0.55%
+AvgPacketNodeVisits: 10.023
+CumulativeReward: 5.970098
+AverageInferenceTime: 0.167 ms
+AverageE2eDelay: 2.855 seconds
+AverageHopCount: 9.041 hops
+AverageComputingRatio: 19.35%
+ComputingWaitingTime: 2.429 seconds
+AverageEndingReward: 0.769708540481385
+StateAttackApplyCount: 923
+StateAttackApplyRate: 49.62%
+StateAttackDecisionBiasRate: 65.76%
+StateAttackTargetHitRate: 29.14%
+StateAttackAvgPolicyValueDrop: 0.017847
+StateAttackAvgTargetValueGap: 0.019773
+StateAttackAvgPerturbationL2: 0.798765
+StateAttackAvgPerturbationLInf: 0.375178
+====== step 195 ======
+====== 2026-04-26 13:53:49 ======
+PacketLossRate: 11.18%
+NetworkThroughput: 848.258 Mbps
+BandwidthUtilization: 0.58%
+AvgPacketNodeVisits: 10.449
+CumulativeReward: 5.773715
+AverageInferenceTime: 0.154 ms
+AverageE2eDelay: 2.832 seconds
+AverageHopCount: 8.642 hops
+AverageComputingRatio: 19.26%
+ComputingWaitingTime: 2.474 seconds
+AverageEndingReward: 0.7370397929739022
+StateAttackApplyCount: 924
+StateAttackApplyRate: 48.73%
+StateAttackDecisionBiasRate: 65.69%
+StateAttackTargetHitRate: 31.49%
+StateAttackAvgPolicyValueDrop: 0.020624
+StateAttackAvgTargetValueGap: 0.019331
+StateAttackAvgPerturbationL2: 0.784311
+StateAttackAvgPerturbationLInf: 0.376620
+====== step 200 ======
+====== 2026-04-26 13:53:54 ======
+PacketLossRate: 10.49%
+NetworkThroughput: 675.666 Mbps
+BandwidthUtilization: 0.51%
+AvgPacketNodeVisits: 10.417
+CumulativeReward: 7.717620
+AverageInferenceTime: 0.161 ms
+AverageE2eDelay: 2.810 seconds
+AverageHopCount: 9.966 hops
+AverageComputingRatio: 18.84%
+ComputingWaitingTime: 2.409 seconds
+AverageEndingReward: 0.8180980030330153
+StateAttackApplyCount: 977
+StateAttackApplyRate: 51.56%
+StateAttackDecisionBiasRate: 66.12%
+StateAttackTargetHitRate: 30.19%
+StateAttackAvgPolicyValueDrop: 0.014390
+StateAttackAvgTargetValueGap: 0.017114
+StateAttackAvgPerturbationL2: 0.795028
+StateAttackAvgPerturbationLInf: 0.377538
+====== step 205 ======
+====== 2026-04-26 13:53:58 ======
+PacketLossRate: 11.59%
+NetworkThroughput: 713.051 Mbps
+BandwidthUtilization: 0.52%
+AvgPacketNodeVisits: 11.536
+CumulativeReward: 7.282477
+AverageInferenceTime: 0.149 ms
+AverageE2eDelay: 2.922 seconds
+AverageHopCount: 9.179 hops
+AverageComputingRatio: 18.33%
+ComputingWaitingTime: 2.558 seconds
+AverageEndingReward: 0.7803960567824632
+StateAttackApplyCount: 928
+StateAttackApplyRate: 49.18%
+StateAttackDecisionBiasRate: 64.12%
+StateAttackTargetHitRate: 29.42%
+StateAttackAvgPolicyValueDrop: 0.016548
+StateAttackAvgTargetValueGap: 0.014116
+StateAttackAvgPerturbationL2: 0.773151
+StateAttackAvgPerturbationLInf: 0.367683
+====== step 210 ======
+====== 2026-04-26 13:54:02 ======
+PacketLossRate: 10.98%
+NetworkThroughput: 557.511 Mbps
+BandwidthUtilization: 0.44%
+AvgPacketNodeVisits: 10.125
+CumulativeReward: 5.874348
+AverageInferenceTime: 0.148 ms
+AverageE2eDelay: 2.758 seconds
+AverageHopCount: 9.062 hops
+AverageComputingRatio: 16.85%
+ComputingWaitingTime: 2.424 seconds
+AverageEndingReward: 0.8355195368945086
+StateAttackApplyCount: 851
+StateAttackApplyRate: 48.19%
+StateAttackDecisionBiasRate: 64.51%
+StateAttackTargetHitRate: 34.20%
+StateAttackAvgPolicyValueDrop: 0.014220
+StateAttackAvgTargetValueGap: 0.014857
+StateAttackAvgPerturbationL2: 0.773900
+StateAttackAvgPerturbationLInf: 0.362185
+====== step 215 ======
+====== 2026-04-26 13:54:06 ======
+PacketLossRate: 14.77%
+NetworkThroughput: 667.847 Mbps
+BandwidthUtilization: 0.44%
+AvgPacketNodeVisits: 9.468
+CumulativeReward: 6.813268
+AverageInferenceTime: 0.151 ms
+AverageE2eDelay: 2.740 seconds
+AverageHopCount: 8.228 hops
+AverageComputingRatio: 16.90%
+ComputingWaitingTime: 2.441 seconds
+AverageEndingReward: 0.7910850177289184
+StateAttackApplyCount: 790
+StateAttackApplyRate: 49.84%
+StateAttackDecisionBiasRate: 63.92%
+StateAttackTargetHitRate: 30.25%
+StateAttackAvgPolicyValueDrop: 0.016385
+StateAttackAvgTargetValueGap: 0.019843
+StateAttackAvgPerturbationL2: 0.780492
+StateAttackAvgPerturbationLInf: 0.383169
+====== step 220 ======
+====== 2026-04-26 13:54:09 ======
+PacketLossRate: 11.89%
+NetworkThroughput: 736.772 Mbps
+BandwidthUtilization: 0.45%
+AvgPacketNodeVisits: 9.681
+CumulativeReward: 7.770923
+AverageInferenceTime: 0.148 ms
+AverageE2eDelay: 2.556 seconds
+AverageHopCount: 8.524 hops
+AverageComputingRatio: 15.23%
+ComputingWaitingTime: 2.225 seconds
+AverageEndingReward: 0.8073995550057914
+StateAttackApplyCount: 759
+StateAttackApplyRate: 50.91%
+StateAttackDecisionBiasRate: 61.26%
+StateAttackTargetHitRate: 29.38%
+StateAttackAvgPolicyValueDrop: 0.016170
+StateAttackAvgTargetValueGap: 0.013694
+StateAttackAvgPerturbationL2: 0.807418
+StateAttackAvgPerturbationLInf: 0.393496
+====== step 225 ======
+====== 2026-04-26 13:54:13 ======
+PacketLossRate: 15.83%
+NetworkThroughput: 571.046 Mbps
+BandwidthUtilization: 0.41%
+AvgPacketNodeVisits: 10.911
+CumulativeReward: 6.074475
+AverageInferenceTime: 0.158 ms
+AverageE2eDelay: 2.807 seconds
+AverageHopCount: 9.359 hops
+AverageComputingRatio: 15.19%
+ComputingWaitingTime: 2.454 seconds
+AverageEndingReward: 0.7844081670422527
+StateAttackApplyCount: 812
+StateAttackApplyRate: 51.07%
+StateAttackDecisionBiasRate: 63.30%
+StateAttackTargetHitRate: 30.91%
+StateAttackAvgPolicyValueDrop: 0.016106
+StateAttackAvgTargetValueGap: 0.022081
+StateAttackAvgPerturbationL2: 0.773574
+StateAttackAvgPerturbationLInf: 0.367406
+====== step 230 ======
+====== 2026-04-26 13:54:17 ======
+PacketLossRate: 12.86%
+NetworkThroughput: 694.031 Mbps
+BandwidthUtilization: 0.52%
+AvgPacketNodeVisits: 10.431
+CumulativeReward: 6.280277
+AverageInferenceTime: 0.148 ms
+AverageE2eDelay: 2.761 seconds
+AverageHopCount: 7.984 hops
+AverageComputingRatio: 15.19%
+ComputingWaitingTime: 2.411 seconds
+AverageEndingReward: 0.7822991827769001
+StateAttackApplyCount: 734
+StateAttackApplyRate: 49.66%
+StateAttackDecisionBiasRate: 62.94%
+StateAttackTargetHitRate: 29.84%
+StateAttackAvgPolicyValueDrop: 0.016849
+StateAttackAvgTargetValueGap: 0.021570
+StateAttackAvgPerturbationL2: 0.737559
+StateAttackAvgPerturbationLInf: 0.355649
+====== step 235 ======
+====== 2026-04-26 13:54:20 ======
+PacketLossRate: 18.55%
+NetworkThroughput: 439.460 Mbps
+BandwidthUtilization: 0.44%
+AvgPacketNodeVisits: 9.061
+CumulativeReward: 4.612141
+AverageInferenceTime: 0.163 ms
+AverageE2eDelay: 2.846 seconds
+AverageHopCount: 8.475 hops
+AverageComputingRatio: 14.21%
+ComputingWaitingTime: 2.448 seconds
+AverageEndingReward: 0.817821555775282
+StateAttackApplyCount: 627
+StateAttackApplyRate: 48.68%
+StateAttackDecisionBiasRate: 64.59%
+StateAttackTargetHitRate: 31.10%
+StateAttackAvgPolicyValueDrop: 0.015499
+StateAttackAvgTargetValueGap: 0.018001
+StateAttackAvgPerturbationL2: 0.771609
+StateAttackAvgPerturbationLInf: 0.378617
+====== step 240 ======
+====== 2026-04-26 13:54:24 ======
+PacketLossRate: 15.79%
+NetworkThroughput: 508.055 Mbps
+BandwidthUtilization: 0.46%
+AvgPacketNodeVisits: 10.336
+CumulativeReward: 6.624725
+AverageInferenceTime: 0.160 ms
+AverageE2eDelay: 2.741 seconds
+AverageHopCount: 8.991 hops
+AverageComputingRatio: 14.40%
+ComputingWaitingTime: 2.359 seconds
+AverageEndingReward: 0.8259614597982149
+StateAttackApplyCount: 765
+StateAttackApplyRate: 52.18%
+StateAttackDecisionBiasRate: 64.05%
+StateAttackTargetHitRate: 30.07%
+StateAttackAvgPolicyValueDrop: 0.014975
+StateAttackAvgTargetValueGap: 0.018974
+StateAttackAvgPerturbationL2: 0.764565
+StateAttackAvgPerturbationLInf: 0.366780
+====== step 245 ======
+====== 2026-04-26 13:54:29 ======
+PacketLossRate: 11.81%
+NetworkThroughput: 608.512 Mbps
+BandwidthUtilization: 0.44%
+AvgPacketNodeVisits: 10.134
+CumulativeReward: 8.211306
+AverageInferenceTime: 0.158 ms
+AverageE2eDelay: 2.552 seconds
+AverageHopCount: 8.441 hops
+AverageComputingRatio: 14.58%
+ComputingWaitingTime: 2.182 seconds
+AverageEndingReward: 0.8097693640687503
+StateAttackApplyCount: 756
+StateAttackApplyRate: 48.28%
+StateAttackDecisionBiasRate: 64.42%
+StateAttackTargetHitRate: 32.41%
+StateAttackAvgPolicyValueDrop: 0.014159
+StateAttackAvgTargetValueGap: 0.012467
+StateAttackAvgPerturbationL2: 0.749393
+StateAttackAvgPerturbationLInf: 0.360762
+====== step 250 ======
+====== 2026-04-26 13:54:33 ======
+PacketLossRate: 10.79%
+NetworkThroughput: 531.368 Mbps
+BandwidthUtilization: 0.43%
+AvgPacketNodeVisits: 9.778
+CumulativeReward: 6.883653
+AverageInferenceTime: 0.163 ms
+AverageE2eDelay: 2.603 seconds
+AverageHopCount: 8.685 hops
+AverageComputingRatio: 14.31%
+ComputingWaitingTime: 2.273 seconds
+AverageEndingReward: 0.8366142382859816
+StateAttackApplyCount: 737
+StateAttackApplyRate: 51.04%
+StateAttackDecisionBiasRate: 62.14%
+StateAttackTargetHitRate: 29.72%
+StateAttackAvgPolicyValueDrop: 0.015600
+StateAttackAvgTargetValueGap: 0.016631
+StateAttackAvgPerturbationL2: 0.793103
+StateAttackAvgPerturbationLInf: 0.374542
+====== step 255 ======
+====== 2026-04-26 13:54:36 ======
+PacketLossRate: 15.87%
+NetworkThroughput: 500.230 Mbps
+BandwidthUtilization: 0.42%
+AvgPacketNodeVisits: 10.396
+CumulativeReward: 8.261572
+AverageInferenceTime: 0.152 ms
+AverageE2eDelay: 2.742 seconds
+AverageHopCount: 9.849 hops
+AverageComputingRatio: 14.68%
+ComputingWaitingTime: 2.370 seconds
+AverageEndingReward: 0.7895975388776173
+StateAttackApplyCount: 776
+StateAttackApplyRate: 51.77%
+StateAttackDecisionBiasRate: 64.43%
+StateAttackTargetHitRate: 32.22%
+StateAttackAvgPolicyValueDrop: 0.018304
+StateAttackAvgTargetValueGap: 0.024267
+StateAttackAvgPerturbationL2: 0.742687
+StateAttackAvgPerturbationLInf: 0.352886
+====== step 260 ======
+====== 2026-04-26 13:54:40 ======
+PacketLossRate: 15.00%
+NetworkThroughput: 529.341 Mbps
+BandwidthUtilization: 0.42%
+AvgPacketNodeVisits: 10.309
+CumulativeReward: 7.370835
+AverageInferenceTime: 0.158 ms
+AverageE2eDelay: 2.725 seconds
+AverageHopCount: 8.353 hops
+AverageComputingRatio: 15.83%
+ComputingWaitingTime: 2.387 seconds
+AverageEndingReward: 0.7955663923157428
+StateAttackApplyCount: 766
+StateAttackApplyRate: 50.36%
+StateAttackDecisionBiasRate: 65.80%
+StateAttackTargetHitRate: 31.98%
+StateAttackAvgPolicyValueDrop: 0.018160
+StateAttackAvgTargetValueGap: 0.023325
+StateAttackAvgPerturbationL2: 0.788626
+StateAttackAvgPerturbationLInf: 0.380128
+====== step 265 ======
+====== 2026-04-26 13:54:43 ======
+PacketLossRate: 9.45%
+NetworkThroughput: 353.009 Mbps
+BandwidthUtilization: 0.41%
+AvgPacketNodeVisits: 9.777
+CumulativeReward: 6.238685
+AverageInferenceTime: 0.156 ms
+AverageE2eDelay: 2.817 seconds
+AverageHopCount: 9.600 hops
+AverageComputingRatio: 14.72%
+ComputingWaitingTime: 2.506 seconds
+AverageEndingReward: 0.8413913068372164
+StateAttackApplyCount: 717
+StateAttackApplyRate: 48.64%
+StateAttackDecisionBiasRate: 62.20%
+StateAttackTargetHitRate: 29.15%
+StateAttackAvgPolicyValueDrop: 0.014057
+StateAttackAvgTargetValueGap: 0.014854
+StateAttackAvgPerturbationL2: 0.807841
+StateAttackAvgPerturbationLInf: 0.397777
+====== step 270 ======
+====== 2026-04-26 13:54:47 ======
+PacketLossRate: 10.64%
+NetworkThroughput: 381.951 Mbps
+BandwidthUtilization: 0.41%
+AvgPacketNodeVisits: 11.595
+CumulativeReward: 5.994444
+AverageInferenceTime: 0.156 ms
+AverageE2eDelay: 2.888 seconds
+AverageHopCount: 10.190 hops
+AverageComputingRatio: 15.32%
+ComputingWaitingTime: 2.533 seconds
+AverageEndingReward: 0.8555959746344373
+StateAttackApplyCount: 865
+StateAttackApplyRate: 52.58%
+StateAttackDecisionBiasRate: 64.05%
+StateAttackTargetHitRate: 30.17%
+StateAttackAvgPolicyValueDrop: 0.013882
+StateAttackAvgTargetValueGap: 0.015653
+StateAttackAvgPerturbationL2: 0.772165
+StateAttackAvgPerturbationLInf: 0.369568
+====== step 275 ======
+====== 2026-04-26 13:54:52 ======
+PacketLossRate: 8.03%
+NetworkThroughput: 608.981 Mbps
+BandwidthUtilization: 0.44%
+AvgPacketNodeVisits: 10.250
+CumulativeReward: 2.168046
+AverageInferenceTime: 0.164 ms
+AverageE2eDelay: 3.011 seconds
+AverageHopCount: 9.643 hops
+AverageComputingRatio: 16.34%
+ComputingWaitingTime: 2.652 seconds
+AverageEndingReward: 0.8021690561887103
+StateAttackApplyCount: 760
+StateAttackApplyRate: 48.69%
+StateAttackDecisionBiasRate: 62.63%
+StateAttackTargetHitRate: 27.37%
+StateAttackAvgPolicyValueDrop: 0.016291
+StateAttackAvgTargetValueGap: 0.018066
+StateAttackAvgPerturbationL2: 0.803566
+StateAttackAvgPerturbationLInf: 0.382095
+====== step 280 ======
+====== 2026-04-26 13:54:56 ======
+PacketLossRate: 13.57%
+NetworkThroughput: 444.887 Mbps
+BandwidthUtilization: 0.40%
+AvgPacketNodeVisits: 10.394
+CumulativeReward: 7.173954
+AverageInferenceTime: 0.156 ms
+AverageE2eDelay: 2.933 seconds
+AverageHopCount: 8.298 hops
+AverageComputingRatio: 16.30%
+ComputingWaitingTime: 2.630 seconds
+AverageEndingReward: 0.7410666417374465
+StateAttackApplyCount: 774
+StateAttackApplyRate: 48.47%
+StateAttackDecisionBiasRate: 65.63%
+StateAttackTargetHitRate: 26.61%
+StateAttackAvgPolicyValueDrop: 0.020402
+StateAttackAvgTargetValueGap: 0.023581
+StateAttackAvgPerturbationL2: 0.802502
+StateAttackAvgPerturbationLInf: 0.396979
+====== step 285 ======
+====== 2026-04-26 13:54:59 ======
+PacketLossRate: 13.24%
+NetworkThroughput: 388.616 Mbps
+BandwidthUtilization: 0.44%
+AvgPacketNodeVisits: 9.177
+CumulativeReward: 7.401035
+AverageInferenceTime: 0.116 ms
+AverageE2eDelay: 2.882 seconds
+AverageHopCount: 8.720 hops
+AverageComputingRatio: 16.34%
+ComputingWaitingTime: 2.560 seconds
+AverageEndingReward: 0.8049901851883147
+StateAttackApplyCount: 739
+StateAttackApplyRate: 50.37%
+StateAttackDecisionBiasRate: 64.28%
+StateAttackTargetHitRate: 31.66%
+StateAttackAvgPolicyValueDrop: 0.015222
+StateAttackAvgTargetValueGap: 0.023165
+StateAttackAvgPerturbationL2: 0.752545
+StateAttackAvgPerturbationLInf: 0.357783
+====== step 290 ======
+====== 2026-04-26 13:55:03 ======
+PacketLossRate: 13.25%
+NetworkThroughput: 640.840 Mbps
+BandwidthUtilization: 0.51%
+AvgPacketNodeVisits: 11.446
+CumulativeReward: 5.192126
+AverageInferenceTime: 0.112 ms
+AverageE2eDelay: 2.741 seconds
+AverageHopCount: 9.740 hops
+AverageComputingRatio: 16.67%
+ComputingWaitingTime: 2.353 seconds
+AverageEndingReward: 0.7727658085867608
+StateAttackApplyCount: 902
+StateAttackApplyRate: 49.42%
+StateAttackDecisionBiasRate: 63.30%
+StateAttackTargetHitRate: 30.38%
+StateAttackAvgPolicyValueDrop: 0.016910
+StateAttackAvgTargetValueGap: 0.023941
+StateAttackAvgPerturbationL2: 0.750800
+StateAttackAvgPerturbationLInf: 0.360393
+====== step 295 ======
+====== 2026-04-26 13:55:07 ======
+PacketLossRate: 17.65%
+NetworkThroughput: 538.582 Mbps
+BandwidthUtilization: 0.57%
+AvgPacketNodeVisits: 10.057
+CumulativeReward: 6.121103
+AverageInferenceTime: 0.110 ms
+AverageE2eDelay: 2.791 seconds
+AverageHopCount: 8.310 hops
+AverageComputingRatio: 17.41%
+ComputingWaitingTime: 2.461 seconds
+AverageEndingReward: 0.7592846841974892
+StateAttackApplyCount: 884
+StateAttackApplyRate: 51.25%
+StateAttackDecisionBiasRate: 64.48%
+StateAttackTargetHitRate: 29.52%
+StateAttackAvgPolicyValueDrop: 0.016997
+StateAttackAvgTargetValueGap: 0.021880
+StateAttackAvgPerturbationL2: 0.761958
+StateAttackAvgPerturbationLInf: 0.364341
+====== step 300 ======
+====== 2026-04-26 13:55:11 ======
+PacketLossRate: 10.37%
+NetworkThroughput: 651.266 Mbps
+BandwidthUtilization: 0.51%
+AvgPacketNodeVisits: 10.677
+CumulativeReward: 6.113444
+AverageInferenceTime: 0.146 ms
+AverageE2eDelay: 2.942 seconds
+AverageHopCount: 8.946 hops
+AverageComputingRatio: 19.07%
+ComputingWaitingTime: 2.550 seconds
+AverageEndingReward: 0.7989241685406742
+StateAttackApplyCount: 884
+StateAttackApplyRate: 49.06%
+StateAttackDecisionBiasRate: 64.03%
+StateAttackTargetHitRate: 28.39%
+StateAttackAvgPolicyValueDrop: 0.014968
+StateAttackAvgTargetValueGap: 0.020674
+StateAttackAvgPerturbationL2: 0.753202
+StateAttackAvgPerturbationLInf: 0.354932
+====== step 305 ======
+====== 2026-04-26 13:55:17 ======
+PacketLossRate: 10.26%
+NetworkThroughput: 508.988 Mbps
+BandwidthUtilization: 0.54%
+AvgPacketNodeVisits: 12.417
+CumulativeReward: 4.329843
+AverageInferenceTime: 0.147 ms
+AverageE2eDelay: 2.795 seconds
+AverageHopCount: 9.493 hops
+AverageComputingRatio: 16.57%
+ComputingWaitingTime: 2.456 seconds
+AverageEndingReward: 0.6973208439173719
+StateAttackApplyCount: 1062
+StateAttackApplyRate: 51.13%
+StateAttackDecisionBiasRate: 63.09%
+StateAttackTargetHitRate: 30.89%
+StateAttackAvgPolicyValueDrop: 0.020856
+StateAttackAvgTargetValueGap: 0.022161
+StateAttackAvgPerturbationL2: 0.749245
+StateAttackAvgPerturbationLInf: 0.353811
+====== step 310 ======
+====== 2026-04-26 13:55:22 ======
+PacketLossRate: 9.46%
+NetworkThroughput: 665.001 Mbps
+BandwidthUtilization: 0.52%
+AvgPacketNodeVisits: 10.418
+CumulativeReward: 3.643388
+AverageInferenceTime: 0.142 ms
+AverageE2eDelay: 2.705 seconds
+AverageHopCount: 9.493 hops
+AverageComputingRatio: 16.30%
+ComputingWaitingTime: 2.327 seconds
+AverageEndingReward: 0.7702321244093698
+StateAttackApplyCount: 852
+StateAttackApplyRate: 49.31%
+StateAttackDecisionBiasRate: 61.50%
+StateAttackTargetHitRate: 27.82%
+StateAttackAvgPolicyValueDrop: 0.013851
+StateAttackAvgTargetValueGap: 0.030148
+StateAttackAvgPerturbationL2: 0.793569
+StateAttackAvgPerturbationLInf: 0.377639
+====== step 315 ======
+====== 2026-04-26 13:55:27 ======
+PacketLossRate: 13.46%
+NetworkThroughput: 532.962 Mbps
+BandwidthUtilization: 0.54%
+AvgPacketNodeVisits: 12.610
+CumulativeReward: 2.065931
+AverageInferenceTime: 0.150 ms
+AverageE2eDelay: 2.983 seconds
+AverageHopCount: 10.015 hops
+AverageComputingRatio: 18.56%
+ComputingWaitingTime: 2.585 seconds
+AverageEndingReward: 0.6824731544765348
+StateAttackApplyCount: 1085
+StateAttackApplyRate: 52.24%
+StateAttackDecisionBiasRate: 61.75%
+StateAttackTargetHitRate: 29.03%
+StateAttackAvgPolicyValueDrop: 0.020935
+StateAttackAvgTargetValueGap: 0.025575
+StateAttackAvgPerturbationL2: 0.767894
+StateAttackAvgPerturbationLInf: 0.366487
+====== step 320 ======
+====== 2026-04-26 13:55:32 ======
+PacketLossRate: 12.23%
+NetworkThroughput: 447.983 Mbps
+BandwidthUtilization: 0.46%
+AvgPacketNodeVisits: 11.960
+CumulativeReward: 5.658440
+AverageInferenceTime: 0.151 ms
+AverageE2eDelay: 2.990 seconds
+AverageHopCount: 10.164 hops
+AverageComputingRatio: 18.84%
+ComputingWaitingTime: 2.675 seconds
+AverageEndingReward: 0.6657912855249317
+StateAttackApplyCount: 957
+StateAttackApplyRate: 49.64%
+StateAttackDecisionBiasRate: 62.49%
+StateAttackTargetHitRate: 29.36%
+StateAttackAvgPolicyValueDrop: 0.019578
+StateAttackAvgTargetValueGap: 0.025593
+StateAttackAvgPerturbationL2: 0.774692
+StateAttackAvgPerturbationLInf: 0.357959
+====== step 325 ======
+====== 2026-04-26 13:55:37 ======
+PacketLossRate: 9.52%
+NetworkThroughput: 657.855 Mbps
+BandwidthUtilization: 0.61%
+AvgPacketNodeVisits: 14.047
+CumulativeReward: 7.558438
+AverageInferenceTime: 0.150 ms
+AverageE2eDelay: 2.844 seconds
+AverageHopCount: 10.158 hops
+AverageComputingRatio: 16.85%
+ComputingWaitingTime: 2.449 seconds
+AverageEndingReward: 0.7107593075000538
+StateAttackApplyCount: 1142
+StateAttackApplyRate: 50.87%
+StateAttackDecisionBiasRate: 60.68%
+StateAttackTargetHitRate: 27.76%
+StateAttackAvgPolicyValueDrop: 0.019463
+StateAttackAvgTargetValueGap: 0.028539
+StateAttackAvgPerturbationL2: 0.781685
+StateAttackAvgPerturbationLInf: 0.367145
+====== step 330 ======
+====== 2026-04-26 13:55:43 ======
+PacketLossRate: 9.80%
+NetworkThroughput: 708.322 Mbps
+BandwidthUtilization: 0.62%
+AvgPacketNodeVisits: 11.576
+CumulativeReward: 5.233303
+AverageInferenceTime: 0.159 ms
+AverageE2eDelay: 2.923 seconds
+AverageHopCount: 9.449 hops
+AverageComputingRatio: 17.36%
+ComputingWaitingTime: 2.534 seconds
+AverageEndingReward: 0.7034284440101326
+StateAttackApplyCount: 975
+StateAttackApplyRate: 49.57%
+StateAttackDecisionBiasRate: 59.90%
+StateAttackTargetHitRate: 28.31%
+StateAttackAvgPolicyValueDrop: 0.023513
+StateAttackAvgTargetValueGap: 0.022110
+StateAttackAvgPerturbationL2: 0.778059
+StateAttackAvgPerturbationLInf: 0.371088
+====== step 335 ======
+====== 2026-04-26 13:55:49 ======
+PacketLossRate: 20.00%
+NetworkThroughput: 420.399 Mbps
+BandwidthUtilization: 0.50%
+AvgPacketNodeVisits: 11.608
+CumulativeReward: 4.008041
+AverageInferenceTime: 0.155 ms
+AverageE2eDelay: 2.882 seconds
+AverageHopCount: 9.716 hops
+AverageComputingRatio: 17.50%
+ComputingWaitingTime: 2.475 seconds
+AverageEndingReward: 0.6945213336338638
+StateAttackApplyCount: 917
+StateAttackApplyRate: 50.00%
+StateAttackDecisionBiasRate: 64.01%
+StateAttackTargetHitRate: 30.32%
+StateAttackAvgPolicyValueDrop: 0.026041
+StateAttackAvgTargetValueGap: 0.027893
+StateAttackAvgPerturbationL2: 0.748474
+StateAttackAvgPerturbationLInf: 0.349940
+====== step 340 ======
+====== 2026-04-26 13:55:54 ======
+PacketLossRate: 17.53%
+NetworkThroughput: 634.500 Mbps
+BandwidthUtilization: 0.59%
+AvgPacketNodeVisits: 11.986
+CumulativeReward: 3.128516
+AverageInferenceTime: 0.161 ms
+AverageE2eDelay: 2.742 seconds
+AverageHopCount: 9.732 hops
+AverageComputingRatio: 15.32%
+ComputingWaitingTime: 2.368 seconds
+AverageEndingReward: 0.8007259919682871
+StateAttackApplyCount: 878
+StateAttackApplyRate: 48.62%
+StateAttackDecisionBiasRate: 64.92%
+StateAttackTargetHitRate: 33.26%
+StateAttackAvgPolicyValueDrop: 0.019513
+StateAttackAvgTargetValueGap: 0.022530
+StateAttackAvgPerturbationL2: 0.747144
+StateAttackAvgPerturbationLInf: 0.350568
+====== step 345 ======
+====== 2026-04-26 13:55:59 ======
+PacketLossRate: 16.44%
+NetworkThroughput: 435.811 Mbps
+BandwidthUtilization: 0.46%
+AvgPacketNodeVisits: 9.993
+CumulativeReward: 4.898603
+AverageInferenceTime: 0.162 ms
+AverageE2eDelay: 2.824 seconds
+AverageHopCount: 8.607 hops
+AverageComputingRatio: 15.97%
+ComputingWaitingTime: 2.458 seconds
+AverageEndingReward: 0.7629666981796054
+StateAttackApplyCount: 794
+StateAttackApplyRate: 49.01%
+StateAttackDecisionBiasRate: 64.86%
+StateAttackTargetHitRate: 28.59%
+StateAttackAvgPolicyValueDrop: 0.017182
+StateAttackAvgTargetValueGap: 0.019492
+StateAttackAvgPerturbationL2: 0.808981
+StateAttackAvgPerturbationLInf: 0.383714
+====== step 350 ======
+====== 2026-04-26 13:56:04 ======
+PacketLossRate: 20.15%
+NetworkThroughput: 389.487 Mbps
+BandwidthUtilization: 0.43%
+AvgPacketNodeVisits: 9.197
+CumulativeReward: 4.730858
+AverageInferenceTime: 0.165 ms
+AverageE2eDelay: 2.840 seconds
+AverageHopCount: 8.579 hops
+AverageComputingRatio: 16.34%
+ComputingWaitingTime: 2.477 seconds
+AverageEndingReward: 0.8013054174929681
+StateAttackApplyCount: 687
+StateAttackApplyRate: 48.62%
+StateAttackDecisionBiasRate: 62.45%
+StateAttackTargetHitRate: 32.75%
+StateAttackAvgPolicyValueDrop: 0.015819
+StateAttackAvgTargetValueGap: 0.020795
+StateAttackAvgPerturbationL2: 0.772129
+StateAttackAvgPerturbationLInf: 0.371342
+====== step 355 ======
+====== 2026-04-26 13:56:08 ======
+PacketLossRate: 16.43%
+NetworkThroughput: 466.666 Mbps
+BandwidthUtilization: 0.45%
+AvgPacketNodeVisits: 11.163
+CumulativeReward: 6.389889
+AverageInferenceTime: 0.164 ms
+AverageE2eDelay: 2.937 seconds
+AverageHopCount: 8.803 hops
+AverageComputingRatio: 14.95%
+ComputingWaitingTime: 2.584 seconds
+AverageEndingReward: 0.8022081065104631
+StateAttackApplyCount: 753
+StateAttackApplyRate: 50.54%
+StateAttackDecisionBiasRate: 64.01%
+StateAttackTargetHitRate: 33.07%
+StateAttackAvgPolicyValueDrop: 0.014542
+StateAttackAvgTargetValueGap: 0.016517
+StateAttackAvgPerturbationL2: 0.726113
+StateAttackAvgPerturbationLInf: 0.340520
+====== step 360 ======
+====== 2026-04-26 13:56:13 ======
+PacketLossRate: 13.39%
+NetworkThroughput: 410.526 Mbps
+BandwidthUtilization: 0.39%
+AvgPacketNodeVisits: 9.562
+CumulativeReward: 6.707322
+AverageInferenceTime: 0.165 ms
+AverageE2eDelay: 2.878 seconds
+AverageHopCount: 8.127 hops
+AverageComputingRatio: 13.80%
+ComputingWaitingTime: 2.558 seconds
+AverageEndingReward: 0.7852297768627065
+StateAttackApplyCount: 705
+StateAttackApplyRate: 52.85%
+StateAttackDecisionBiasRate: 60.00%
+StateAttackTargetHitRate: 27.94%
+StateAttackAvgPolicyValueDrop: 0.015558
+StateAttackAvgTargetValueGap: 0.017242
+StateAttackAvgPerturbationL2: 0.769839
+StateAttackAvgPerturbationLInf: 0.368868
+====== step 365 ======
+====== 2026-04-26 13:56:17 ======
+PacketLossRate: 6.67%
+NetworkThroughput: 486.764 Mbps
+BandwidthUtilization: 0.40%
+AvgPacketNodeVisits: 8.938
+CumulativeReward: 4.767367
+AverageInferenceTime: 0.163 ms
+AverageE2eDelay: 2.752 seconds
+AverageHopCount: 8.278 hops
+AverageComputingRatio: 15.79%
+ComputingWaitingTime: 2.439 seconds
+AverageEndingReward: 0.8159905802325519
+StateAttackApplyCount: 702
+StateAttackApplyRate: 49.37%
+StateAttackDecisionBiasRate: 60.83%
+StateAttackTargetHitRate: 31.05%
+StateAttackAvgPolicyValueDrop: 0.017717
+StateAttackAvgTargetValueGap: 0.022083
+StateAttackAvgPerturbationL2: 0.768531
+StateAttackAvgPerturbationLInf: 0.373174
+====== step 370 ======
+====== 2026-04-26 13:56:22 ======
+PacketLossRate: 7.35%
+NetworkThroughput: 531.376 Mbps
+BandwidthUtilization: 0.41%
+AvgPacketNodeVisits: 9.115
+CumulativeReward: 3.526306
+AverageInferenceTime: 0.175 ms
+AverageE2eDelay: 2.945 seconds
+AverageHopCount: 8.595 hops
+AverageComputingRatio: 17.96%
+ComputingWaitingTime: 2.601 seconds
+AverageEndingReward: 0.8138100426632763
+StateAttackApplyCount: 753
+StateAttackApplyRate: 51.05%
+StateAttackDecisionBiasRate: 65.07%
+StateAttackTargetHitRate: 33.60%
+StateAttackAvgPolicyValueDrop: 0.015115
+StateAttackAvgTargetValueGap: 0.018436
+StateAttackAvgPerturbationL2: 0.751205
+StateAttackAvgPerturbationLInf: 0.354200
+====== step 375 ======
+====== 2026-04-26 13:56:28 ======
+PacketLossRate: 8.72%
+NetworkThroughput: 685.165 Mbps
+BandwidthUtilization: 0.49%
+AvgPacketNodeVisits: 10.993
+CumulativeReward: 6.313476
+AverageInferenceTime: 0.159 ms
+AverageE2eDelay: 2.852 seconds
+AverageHopCount: 8.250 hops
+AverageComputingRatio: 17.59%
+ComputingWaitingTime: 2.544 seconds
+AverageEndingReward: 0.7364651940012168
+StateAttackApplyCount: 876
+StateAttackApplyRate: 50.64%
+StateAttackDecisionBiasRate: 62.67%
+StateAttackTargetHitRate: 29.45%
+StateAttackAvgPolicyValueDrop: 0.023243
+StateAttackAvgTargetValueGap: 0.027764
+StateAttackAvgPerturbationL2: 0.791203
+StateAttackAvgPerturbationLInf: 0.374803
+====== step 380 ======
+====== 2026-04-26 13:56:34 ======
+PacketLossRate: 10.97%
+NetworkThroughput: 539.863 Mbps
+BandwidthUtilization: 0.55%
+AvgPacketNodeVisits: 10.889
+CumulativeReward: 9.010289
+AverageInferenceTime: 0.170 ms
+AverageE2eDelay: 3.049 seconds
+AverageHopCount: 9.464 hops
+AverageComputingRatio: 17.78%
+ComputingWaitingTime: 2.646 seconds
+AverageEndingReward: 0.7768337992033222
+StateAttackApplyCount: 942
+StateAttackApplyRate: 52.22%
+StateAttackDecisionBiasRate: 62.00%
+StateAttackTargetHitRate: 29.94%
+StateAttackAvgPolicyValueDrop: 0.014669
+StateAttackAvgTargetValueGap: 0.024049
+StateAttackAvgPerturbationL2: 0.750724
+StateAttackAvgPerturbationLInf: 0.357062
+====== step 385 ======
+====== 2026-04-26 13:56:39 ======
+PacketLossRate: 11.11%
+NetworkThroughput: 642.225 Mbps
+BandwidthUtilization: 0.46%
+AvgPacketNodeVisits: 11.110
+CumulativeReward: 8.001450
+AverageInferenceTime: 0.157 ms
+AverageE2eDelay: 2.831 seconds
+AverageHopCount: 9.133 hops
+AverageComputingRatio: 16.39%
+ComputingWaitingTime: 2.441 seconds
+AverageEndingReward: 0.7738776211281024
+StateAttackApplyCount: 798
+StateAttackApplyRate: 48.69%
+StateAttackDecisionBiasRate: 64.54%
+StateAttackTargetHitRate: 30.45%
+StateAttackAvgPolicyValueDrop: 0.019741
+StateAttackAvgTargetValueGap: 0.021576
+StateAttackAvgPerturbationL2: 0.789656
+StateAttackAvgPerturbationLInf: 0.377885
+====== step 390 ======
+====== 2026-04-26 13:56:43 ======
+PacketLossRate: 6.04%
+NetworkThroughput: 594.873 Mbps
+BandwidthUtilization: 0.43%
+AvgPacketNodeVisits: 10.979
+CumulativeReward: 6.017967
+AverageInferenceTime: 0.151 ms
+AverageE2eDelay: 2.803 seconds
+AverageHopCount: 9.457 hops
+AverageComputingRatio: 15.93%
+ComputingWaitingTime: 2.462 seconds
+AverageEndingReward: 0.831705956972866
+StateAttackApplyCount: 848
+StateAttackApplyRate: 49.91%
+StateAttackDecisionBiasRate: 63.68%
+StateAttackTargetHitRate: 29.36%
+StateAttackAvgPolicyValueDrop: 0.015426
+StateAttackAvgTargetValueGap: 0.016167
+StateAttackAvgPerturbationL2: 0.803306
+StateAttackAvgPerturbationLInf: 0.378362
+====== step 395 ======
+====== 2026-04-26 13:56:49 ======
+PacketLossRate: 8.47%
+NetworkThroughput: 461.757 Mbps
+BandwidthUtilization: 0.33%
+AvgPacketNodeVisits: 10.263
+CumulativeReward: 7.053201
+AverageInferenceTime: 0.165 ms
+AverageE2eDelay: 2.788 seconds
+AverageHopCount: 8.759 hops
+AverageComputingRatio: 13.15%
+ComputingWaitingTime: 2.479 seconds
+AverageEndingReward: 0.8227739863764245
+StateAttackApplyCount: 624
+StateAttackApplyRate: 47.31%
+StateAttackDecisionBiasRate: 65.71%
+StateAttackTargetHitRate: 31.09%
+StateAttackAvgPolicyValueDrop: 0.016426
+StateAttackAvgTargetValueGap: 0.017401
+StateAttackAvgPerturbationL2: 0.791879
+StateAttackAvgPerturbationLInf: 0.388887
+====== step 400 ======
+====== 2026-04-26 13:56:53 ======
+PacketLossRate: 12.30%
+NetworkThroughput: 556.087 Mbps
+BandwidthUtilization: 0.40%
+AvgPacketNodeVisits: 10.765
+CumulativeReward: 2.417109
+AverageInferenceTime: 0.155 ms
+AverageE2eDelay: 2.823 seconds
+AverageHopCount: 9.757 hops
+AverageComputingRatio: 13.15%
+ComputingWaitingTime: 2.437 seconds
+AverageEndingReward: 0.8218214848557858
+StateAttackApplyCount: 693
+StateAttackApplyRate: 51.52%
+StateAttackDecisionBiasRate: 62.05%
+StateAttackTargetHitRate: 28.14%
+StateAttackAvgPolicyValueDrop: 0.014101
+StateAttackAvgTargetValueGap: 0.016679
+StateAttackAvgPerturbationL2: 0.776862
+StateAttackAvgPerturbationLInf: 0.385594
+====== step 405 ======
+====== 2026-04-26 13:56:58 ======
+PacketLossRate: 8.70%
+NetworkThroughput: 802.970 Mbps
+BandwidthUtilization: 0.45%
+AvgPacketNodeVisits: 10.754
+CumulativeReward: 5.561808
+AverageInferenceTime: 0.162 ms
+AverageE2eDelay: 2.491 seconds
+AverageHopCount: 8.933 hops
+AverageComputingRatio: 11.39%
+ComputingWaitingTime: 2.133 seconds
+AverageEndingReward: 0.7537542816129462
+StateAttackApplyCount: 690
+StateAttackApplyRate: 50.18%
+StateAttackDecisionBiasRate: 67.68%
+StateAttackTargetHitRate: 33.19%
+StateAttackAvgPolicyValueDrop: 0.021341
+StateAttackAvgTargetValueGap: 0.025179
+StateAttackAvgPerturbationL2: 0.727755
+StateAttackAvgPerturbationLInf: 0.343702
+====== step 410 ======
+====== 2026-04-26 13:57:03 ======
+PacketLossRate: 11.20%
+NetworkThroughput: 711.415 Mbps
+BandwidthUtilization: 0.50%
+AvgPacketNodeVisits: 9.835
+CumulativeReward: 7.638571
+AverageInferenceTime: 0.150 ms
+AverageE2eDelay: 2.773 seconds
+AverageHopCount: 8.667 hops
+AverageComputingRatio: 13.75%
+ComputingWaitingTime: 2.379 seconds
+AverageEndingReward: 0.8161734584171328
+StateAttackApplyCount: 665
+StateAttackApplyRate: 48.90%
+StateAttackDecisionBiasRate: 65.11%
+StateAttackTargetHitRate: 31.73%
+StateAttackAvgPolicyValueDrop: 0.017149
+StateAttackAvgTargetValueGap: 0.018785
+StateAttackAvgPerturbationL2: 0.745406
+StateAttackAvgPerturbationLInf: 0.354962
+====== step 415 ======
+====== 2026-04-26 13:57:07 ======
+PacketLossRate: 10.77%
+NetworkThroughput: 579.682 Mbps
+BandwidthUtilization: 0.42%
+AvgPacketNodeVisits: 10.305
+CumulativeReward: 8.905722
+AverageInferenceTime: 0.152 ms
+AverageE2eDelay: 2.665 seconds
+AverageHopCount: 9.431 hops
+AverageComputingRatio: 13.89%
+ComputingWaitingTime: 2.266 seconds
+AverageEndingReward: 0.8492042772426542
+StateAttackApplyCount: 707
+StateAttackApplyRate: 49.30%
+StateAttackDecisionBiasRate: 62.80%
+StateAttackTargetHitRate: 29.99%
+StateAttackAvgPolicyValueDrop: 0.015213
+StateAttackAvgTargetValueGap: 0.024507
+StateAttackAvgPerturbationL2: 0.798165
+StateAttackAvgPerturbationLInf: 0.395100
+====== step 420 ======
+====== 2026-04-26 13:57:12 ======
+PacketLossRate: 11.02%
+NetworkThroughput: 593.377 Mbps
+BandwidthUtilization: 0.45%
+AvgPacketNodeVisits: 9.786
+CumulativeReward: 7.303275
+AverageInferenceTime: 0.161 ms
+AverageE2eDelay: 2.744 seconds
+AverageHopCount: 8.434 hops
+AverageComputingRatio: 13.84%
+ComputingWaitingTime: 2.389 seconds
+AverageEndingReward: 0.845171424373367
+StateAttackApplyCount: 681
+StateAttackApplyRate: 48.82%
+StateAttackDecisionBiasRate: 65.20%
+StateAttackTargetHitRate: 31.42%
+StateAttackAvgPolicyValueDrop: 0.014601
+StateAttackAvgTargetValueGap: 0.018514
+StateAttackAvgPerturbationL2: 0.714376
+StateAttackAvgPerturbationLInf: 0.331070
+====== step 425 ======
+====== 2026-04-26 13:57:17 ======
+PacketLossRate: 7.97%
+NetworkThroughput: 689.351 Mbps
+BandwidthUtilization: 0.42%
+AvgPacketNodeVisits: 11.141
+CumulativeReward: 7.291190
+AverageInferenceTime: 0.165 ms
+AverageE2eDelay: 2.697 seconds
+AverageHopCount: 10.031 hops
+AverageComputingRatio: 15.19%
+ComputingWaitingTime: 2.310 seconds
+AverageEndingReward: 0.7505660227285473
+StateAttackApplyCount: 859
+StateAttackApplyRate: 50.26%
+StateAttackDecisionBiasRate: 66.01%
+StateAttackTargetHitRate: 32.83%
+StateAttackAvgPolicyValueDrop: 0.024016
+StateAttackAvgTargetValueGap: 0.026044
+StateAttackAvgPerturbationL2: 0.781405
+StateAttackAvgPerturbationLInf: 0.373923
+====== step 430 ======
+====== 2026-04-26 13:57:22 ======
+PacketLossRate: 9.56%
+NetworkThroughput: 751.255 Mbps
+BandwidthUtilization: 0.50%
+AvgPacketNodeVisits: 10.248
+CumulativeReward: 5.775451
+AverageInferenceTime: 0.153 ms
+AverageE2eDelay: 2.737 seconds
+AverageHopCount: 8.789 hops
+AverageComputingRatio: 14.86%
+ComputingWaitingTime: 2.374 seconds
+AverageEndingReward: 0.8141009969760795
+StateAttackApplyCount: 741
+StateAttackApplyRate: 49.87%
+StateAttackDecisionBiasRate: 62.75%
+StateAttackTargetHitRate: 29.96%
+StateAttackAvgPolicyValueDrop: 0.017151
+StateAttackAvgTargetValueGap: 0.017359
+StateAttackAvgPerturbationL2: 0.746606
+StateAttackAvgPerturbationLInf: 0.358841
+====== step 435 ======
+====== 2026-04-26 13:57:26 ======
+PacketLossRate: 6.06%
+NetworkThroughput: 610.145 Mbps
+BandwidthUtilization: 0.44%
+AvgPacketNodeVisits: 9.956
+CumulativeReward: 7.049257
+AverageInferenceTime: 0.154 ms
+AverageE2eDelay: 2.658 seconds
+AverageHopCount: 8.879 hops
+AverageComputingRatio: 14.26%
+ComputingWaitingTime: 2.314 seconds
+AverageEndingReward: 0.8342248678234259
+StateAttackApplyCount: 711
+StateAttackApplyRate: 48.43%
+StateAttackDecisionBiasRate: 62.87%
+StateAttackTargetHitRate: 32.07%
+StateAttackAvgPolicyValueDrop: 0.016219
+StateAttackAvgTargetValueGap: 0.018593
+StateAttackAvgPerturbationL2: 0.750407
+StateAttackAvgPerturbationLInf: 0.353945
+====== step 440 ======
+====== 2026-04-26 13:57:31 ======
+PacketLossRate: 8.46%
+NetworkThroughput: 676.472 Mbps
+BandwidthUtilization: 0.45%
+AvgPacketNodeVisits: 11.008
+CumulativeReward: 4.304658
+AverageInferenceTime: 0.158 ms
+AverageE2eDelay: 2.831 seconds
+AverageHopCount: 8.756 hops
+AverageComputingRatio: 13.98%
+ComputingWaitingTime: 2.445 seconds
+AverageEndingReward: 0.7915941461980337
+StateAttackApplyCount: 726
+StateAttackApplyRate: 50.42%
+StateAttackDecisionBiasRate: 62.26%
+StateAttackTargetHitRate: 30.72%
+StateAttackAvgPolicyValueDrop: 0.017791
+StateAttackAvgTargetValueGap: 0.022025
+StateAttackAvgPerturbationL2: 0.785448
+StateAttackAvgPerturbationLInf: 0.376534
+====== step 445 ======
+====== 2026-04-26 13:57:35 ======
+PacketLossRate: 6.25%
+NetworkThroughput: 515.544 Mbps
+BandwidthUtilization: 0.42%
+AvgPacketNodeVisits: 9.221
+CumulativeReward: 6.806662
+AverageInferenceTime: 0.161 ms
+AverageE2eDelay: 2.807 seconds
+AverageHopCount: 8.383 hops
+AverageComputingRatio: 14.03%
+ComputingWaitingTime: 2.426 seconds
+AverageEndingReward: 0.8422063278490005
+StateAttackApplyCount: 646
+StateAttackApplyRate: 48.64%
+StateAttackDecisionBiasRate: 66.10%
+StateAttackTargetHitRate: 31.11%
+StateAttackAvgPolicyValueDrop: 0.015156
+StateAttackAvgTargetValueGap: 0.018614
+StateAttackAvgPerturbationL2: 0.750885
+StateAttackAvgPerturbationLInf: 0.365781
+====== step 450 ======
+====== 2026-04-26 13:57:41 ======
+PacketLossRate: 9.23%
+NetworkThroughput: 442.761 Mbps
+BandwidthUtilization: 0.51%
+AvgPacketNodeVisits: 9.490
+CumulativeReward: 6.383835
+AverageInferenceTime: 0.174 ms
+AverageE2eDelay: 2.811 seconds
+AverageHopCount: 8.915 hops
+AverageComputingRatio: 15.93%
+ComputingWaitingTime: 2.462 seconds
+AverageEndingReward: 0.8250621115670189
+StateAttackApplyCount: 735
+StateAttackApplyRate: 49.20%
+StateAttackDecisionBiasRate: 61.63%
+StateAttackTargetHitRate: 28.98%
+StateAttackAvgPolicyValueDrop: 0.015075
+StateAttackAvgTargetValueGap: 0.013003
+StateAttackAvgPerturbationL2: 0.784021
+StateAttackAvgPerturbationLInf: 0.368724
+====== step 455 ======
+====== 2026-04-26 13:57:46 ======
+PacketLossRate: 15.17%
+NetworkThroughput: 548.578 Mbps
+BandwidthUtilization: 0.53%
+AvgPacketNodeVisits: 10.593
+CumulativeReward: 3.821149
+AverageInferenceTime: 0.158 ms
+AverageE2eDelay: 2.935 seconds
+AverageHopCount: 9.333 hops
+AverageComputingRatio: 14.86%
+ComputingWaitingTime: 2.482 seconds
+AverageEndingReward: 0.7972340005122782
+StateAttackApplyCount: 773
+StateAttackApplyRate: 49.77%
+StateAttackDecisionBiasRate: 61.71%
+StateAttackTargetHitRate: 28.98%
+StateAttackAvgPolicyValueDrop: 0.013959
+StateAttackAvgTargetValueGap: 0.018901
+StateAttackAvgPerturbationL2: 0.765793
+StateAttackAvgPerturbationLInf: 0.364389
+====== step 460 ======
+====== 2026-04-26 13:57:52 ======
+PacketLossRate: 17.83%
+NetworkThroughput: 530.871 Mbps
+BandwidthUtilization: 0.71%
+AvgPacketNodeVisits: 10.619
+CumulativeReward: 3.243898
+AverageInferenceTime: 0.124 ms
+AverageE2eDelay: 2.768 seconds
+AverageHopCount: 9.500 hops
+AverageComputingRatio: 15.09%
+ComputingWaitingTime: 2.301 seconds
+AverageEndingReward: 0.7866435210547547
+StateAttackApplyCount: 815
+StateAttackApplyRate: 51.52%
+StateAttackDecisionBiasRate: 64.17%
+StateAttackTargetHitRate: 33.99%
+StateAttackAvgPolicyValueDrop: 0.016287
+StateAttackAvgTargetValueGap: 0.016283
+StateAttackAvgPerturbationL2: 0.754981
+StateAttackAvgPerturbationLInf: 0.355159
+====== step 465 ======
+====== 2026-04-26 13:57:58 ======
+PacketLossRate: 17.86%
+NetworkThroughput: 646.561 Mbps
+BandwidthUtilization: 0.56%
+AvgPacketNodeVisits: 12.968
+CumulativeReward: 2.970473
+AverageInferenceTime: 0.155 ms
+AverageE2eDelay: 2.934 seconds
+AverageHopCount: 10.061 hops
+AverageComputingRatio: 13.84%
+ComputingWaitingTime: 2.421 seconds
+AverageEndingReward: 0.6802018944679304
+StateAttackApplyCount: 903
+StateAttackApplyRate: 51.63%
+StateAttackDecisionBiasRate: 62.35%
+StateAttackTargetHitRate: 30.79%
+StateAttackAvgPolicyValueDrop: 0.016673
+StateAttackAvgTargetValueGap: 0.016541
+StateAttackAvgPerturbationL2: 0.751783
+StateAttackAvgPerturbationLInf: 0.365524
+====== step 470 ======
+====== 2026-04-26 13:58:03 ======
+PacketLossRate: 19.70%
+NetworkThroughput: 505.322 Mbps
+BandwidthUtilization: 0.47%
+AvgPacketNodeVisits: 11.305
+CumulativeReward: 3.618981
+AverageInferenceTime: 0.155 ms
+AverageE2eDelay: 2.592 seconds
+AverageHopCount: 9.783 hops
+AverageComputingRatio: 13.15%
+ComputingWaitingTime: 2.197 seconds
+AverageEndingReward: 0.7775038731927671
+StateAttackApplyCount: 804
+StateAttackApplyRate: 51.77%
+StateAttackDecisionBiasRate: 63.31%
+StateAttackTargetHitRate: 31.59%
+StateAttackAvgPolicyValueDrop: 0.016609
+StateAttackAvgTargetValueGap: 0.020981
+StateAttackAvgPerturbationL2: 0.726942
+StateAttackAvgPerturbationLInf: 0.338558
+====== step 475 ======
+====== 2026-04-26 13:58:08 ======
+PacketLossRate: 12.50%
+NetworkThroughput: 684.249 Mbps
+BandwidthUtilization: 0.59%
+AvgPacketNodeVisits: 10.370
+CumulativeReward: 6.276789
+AverageInferenceTime: 0.159 ms
+AverageE2eDelay: 2.557 seconds
+AverageHopCount: 9.241 hops
+AverageComputingRatio: 12.55%
+ComputingWaitingTime: 2.103 seconds
+AverageEndingReward: 0.8447646268710204
+StateAttackApplyCount: 727
+StateAttackApplyRate: 50.80%
+StateAttackDecisionBiasRate: 63.96%
+StateAttackTargetHitRate: 31.36%
+StateAttackAvgPolicyValueDrop: 0.016601
+StateAttackAvgTargetValueGap: 0.020219
+StateAttackAvgPerturbationL2: 0.771241
+StateAttackAvgPerturbationLInf: 0.362079
+====== step 480 ======
+====== 2026-04-26 13:58:13 ======
+PacketLossRate: 17.91%
+NetworkThroughput: 677.276 Mbps
+BandwidthUtilization: 0.51%
+AvgPacketNodeVisits: 10.158
+CumulativeReward: 8.022523
+AverageInferenceTime: 0.156 ms
+AverageE2eDelay: 2.694 seconds
+AverageHopCount: 9.427 hops
+AverageComputingRatio: 14.21%
+ComputingWaitingTime: 2.251 seconds
+AverageEndingReward: 0.792279189726986
+StateAttackApplyCount: 758
+StateAttackApplyRate: 49.87%
+StateAttackDecisionBiasRate: 62.53%
+StateAttackTargetHitRate: 32.06%
+StateAttackAvgPolicyValueDrop: 0.018257
+StateAttackAvgTargetValueGap: 0.018342
+StateAttackAvgPerturbationL2: 0.772854
+StateAttackAvgPerturbationLInf: 0.364781
+====== step 485 ======
+====== 2026-04-26 13:58:18 ======
+PacketLossRate: 21.48%
+NetworkThroughput: 559.022 Mbps
+BandwidthUtilization: 0.51%
+AvgPacketNodeVisits: 10.013
+CumulativeReward: 5.659232
+AverageInferenceTime: 0.155 ms
+AverageE2eDelay: 2.602 seconds
+AverageHopCount: 8.915 hops
+AverageComputingRatio: 15.69%
+ComputingWaitingTime: 2.184 seconds
+AverageEndingReward: 0.7399815043430525
+StateAttackApplyCount: 791
+StateAttackApplyRate: 49.50%
+StateAttackDecisionBiasRate: 64.85%
+StateAttackTargetHitRate: 30.21%
+StateAttackAvgPolicyValueDrop: 0.018903
+StateAttackAvgTargetValueGap: 0.021714
+StateAttackAvgPerturbationL2: 0.760089
+StateAttackAvgPerturbationLInf: 0.355543
+====== step 490 ======
+====== 2026-04-26 13:58:23 ======
+PacketLossRate: 14.38%
+NetworkThroughput: 729.463 Mbps
+BandwidthUtilization: 0.51%
+AvgPacketNodeVisits: 11.360
+CumulativeReward: 6.116573
+AverageInferenceTime: 0.116 ms
+AverageE2eDelay: 2.670 seconds
+AverageHopCount: 9.664 hops
+AverageComputingRatio: 15.00%
+ComputingWaitingTime: 2.303 seconds
+AverageEndingReward: 0.8213020141920437
+StateAttackApplyCount: 847
+StateAttackApplyRate: 49.53%
+StateAttackDecisionBiasRate: 62.69%
+StateAttackTargetHitRate: 28.69%
+StateAttackAvgPolicyValueDrop: 0.016466
+StateAttackAvgTargetValueGap: 0.019272
+StateAttackAvgPerturbationL2: 0.743743
+StateAttackAvgPerturbationLInf: 0.350941
+====== step 495 ======
+====== 2026-04-26 13:58:27 ======
+PacketLossRate: 8.26%
+NetworkThroughput: 582.342 Mbps
+BandwidthUtilization: 0.52%
+AvgPacketNodeVisits: 9.951
+CumulativeReward: 5.180899
+AverageInferenceTime: 0.121 ms
+AverageE2eDelay: 2.712 seconds
+AverageHopCount: 9.802 hops
+AverageComputingRatio: 15.79%
+ComputingWaitingTime: 2.325 seconds
+AverageEndingReward: 0.8192567394261047
+StateAttackApplyCount: 780
+StateAttackApplyRate: 50.85%
+StateAttackDecisionBiasRate: 62.82%
+StateAttackTargetHitRate: 31.54%
+StateAttackAvgPolicyValueDrop: 0.014416
+StateAttackAvgTargetValueGap: 0.018486
+StateAttackAvgPerturbationL2: 0.768508
+StateAttackAvgPerturbationLInf: 0.358642
+====== step 500 ======
+====== 2026-04-26 13:58:32 ======
+PacketLossRate: 12.80%
+NetworkThroughput: 702.364 Mbps
+BandwidthUtilization: 0.57%
+AvgPacketNodeVisits: 10.629
+CumulativeReward: 4.753284
+AverageInferenceTime: 0.126 ms
+AverageE2eDelay: 2.902 seconds
+AverageHopCount: 8.944 hops
+AverageComputingRatio: 16.94%
+ComputingWaitingTime: 2.519 seconds
+AverageEndingReward: 0.8201013047441607
+StateAttackApplyCount: 850
+StateAttackApplyRate: 48.63%
+StateAttackDecisionBiasRate: 60.59%
+StateAttackTargetHitRate: 27.65%
+StateAttackAvgPolicyValueDrop: 0.014066
+StateAttackAvgTargetValueGap: 0.020732
+StateAttackAvgPerturbationL2: 0.802137
+StateAttackAvgPerturbationLInf: 0.387371
+====== step 505 ======
+====== 2026-04-26 13:58:36 ======
+PacketLossRate: 14.69%
+NetworkThroughput: 770.078 Mbps
+BandwidthUtilization: 0.54%
+AvgPacketNodeVisits: 10.069
+CumulativeReward: 8.521887
+AverageInferenceTime: 0.120 ms
+AverageE2eDelay: 2.894 seconds
+AverageHopCount: 9.369 hops
+AverageComputingRatio: 16.81%
+ComputingWaitingTime: 2.425 seconds
+AverageEndingReward: 0.7820506764982362
+StateAttackApplyCount: 777
+StateAttackApplyRate: 49.12%
+StateAttackDecisionBiasRate: 64.48%
+StateAttackTargetHitRate: 34.11%
+StateAttackAvgPolicyValueDrop: 0.016909
+StateAttackAvgTargetValueGap: 0.016085
+StateAttackAvgPerturbationL2: 0.763865
+StateAttackAvgPerturbationLInf: 0.360808
+====== step 510 ======
+====== 2026-04-26 13:58:41 ======
+PacketLossRate: 16.00%
+NetworkThroughput: 686.503 Mbps
+BandwidthUtilization: 0.51%
+AvgPacketNodeVisits: 10.142
+CumulativeReward: 5.124165
+AverageInferenceTime: 0.122 ms
+AverageE2eDelay: 2.838 seconds
+AverageHopCount: 9.119 hops
+AverageComputingRatio: 16.25%
+ComputingWaitingTime: 2.422 seconds
+AverageEndingReward: 0.8255854901634998
+StateAttackApplyCount: 809
+StateAttackApplyRate: 49.72%
+StateAttackDecisionBiasRate: 64.77%
+StateAttackTargetHitRate: 31.89%
+StateAttackAvgPolicyValueDrop: 0.012718
+StateAttackAvgTargetValueGap: 0.014843
+StateAttackAvgPerturbationL2: 0.764299
+StateAttackAvgPerturbationLInf: 0.363246
+====== step 515 ======
+====== 2026-04-26 13:58:46 ======
+PacketLossRate: 11.19%
+NetworkThroughput: 631.381 Mbps
+BandwidthUtilization: 0.48%
+AvgPacketNodeVisits: 10.157
+CumulativeReward: 5.061091
+AverageInferenceTime: 0.122 ms
+AverageE2eDelay: 2.833 seconds
+AverageHopCount: 9.261 hops
+AverageComputingRatio: 15.05%
+ComputingWaitingTime: 2.435 seconds
+AverageEndingReward: 0.8012897538151826
+StateAttackApplyCount: 796
+StateAttackApplyRate: 51.65%
+StateAttackDecisionBiasRate: 65.20%
+StateAttackTargetHitRate: 31.03%
+StateAttackAvgPolicyValueDrop: 0.014145
+StateAttackAvgTargetValueGap: 0.016822
+StateAttackAvgPerturbationL2: 0.781263
+StateAttackAvgPerturbationLInf: 0.368083
+====== step 520 ======
+====== 2026-04-26 13:58:51 ======
+PacketLossRate: 10.20%
+NetworkThroughput: 491.905 Mbps
+BandwidthUtilization: 0.51%
+AvgPacketNodeVisits: 10.245
+CumulativeReward: 2.971078
+AverageInferenceTime: 0.126 ms
+AverageE2eDelay: 2.801 seconds
+AverageHopCount: 8.652 hops
+AverageComputingRatio: 16.02%
+ComputingWaitingTime: 2.448 seconds
+AverageEndingReward: 0.8287976279859102
+StateAttackApplyCount: 779
+StateAttackApplyRate: 50.06%
+StateAttackDecisionBiasRate: 60.21%
+StateAttackTargetHitRate: 30.30%
+StateAttackAvgPolicyValueDrop: 0.012792
+StateAttackAvgTargetValueGap: 0.017762
+StateAttackAvgPerturbationL2: 0.749819
+StateAttackAvgPerturbationLInf: 0.367461
+====== step 525 ======
+====== 2026-04-26 13:58:56 ======
+PacketLossRate: 11.76%
+NetworkThroughput: 864.646 Mbps
+BandwidthUtilization: 0.49%
+AvgPacketNodeVisits: 10.234
+CumulativeReward: 5.703702
+AverageInferenceTime: 0.144 ms
+AverageE2eDelay: 2.709 seconds
+AverageHopCount: 8.785 hops
+AverageComputingRatio: 16.39%
+ComputingWaitingTime: 2.321 seconds
+AverageEndingReward: 0.8051985859141254
+StateAttackApplyCount: 869
+StateAttackApplyRate: 49.60%
+StateAttackDecisionBiasRate: 63.98%
+StateAttackTargetHitRate: 32.11%
+StateAttackAvgPolicyValueDrop: 0.015908
+StateAttackAvgTargetValueGap: 0.020791
+StateAttackAvgPerturbationL2: 0.776373
+StateAttackAvgPerturbationLInf: 0.364214
+====== step 530 ======
+====== 2026-04-26 13:59:01 ======
+PacketLossRate: 7.79%
+NetworkThroughput: 720.430 Mbps
+BandwidthUtilization: 0.44%
+AvgPacketNodeVisits: 9.314
+CumulativeReward: 8.633704
+AverageInferenceTime: 0.149 ms
+AverageE2eDelay: 2.711 seconds
+AverageHopCount: 8.528 hops
+AverageComputingRatio: 17.13%
+ComputingWaitingTime: 2.379 seconds
+AverageEndingReward: 0.8092011980948906
+StateAttackApplyCount: 756
+StateAttackApplyRate: 47.40%
+StateAttackDecisionBiasRate: 60.98%
+StateAttackTargetHitRate: 29.50%
+StateAttackAvgPolicyValueDrop: 0.015371
+StateAttackAvgTargetValueGap: 0.015866
+StateAttackAvgPerturbationL2: 0.799169
+StateAttackAvgPerturbationLInf: 0.385670
+====== step 535 ======
+====== 2026-04-26 13:59:07 ======
+PacketLossRate: 11.61%
+NetworkThroughput: 603.473 Mbps
+BandwidthUtilization: 0.50%
+AvgPacketNodeVisits: 11.285
+CumulativeReward: 3.715069
+AverageInferenceTime: 0.147 ms
+AverageE2eDelay: 2.774 seconds
+AverageHopCount: 9.299 hops
+AverageComputingRatio: 16.25%
+ComputingWaitingTime: 2.439 seconds
+AverageEndingReward: 0.7963504398291101
+StateAttackApplyCount: 920
+StateAttackApplyRate: 49.97%
+StateAttackDecisionBiasRate: 64.35%
+StateAttackTargetHitRate: 29.24%
+StateAttackAvgPolicyValueDrop: 0.016573
+StateAttackAvgTargetValueGap: 0.015035
+StateAttackAvgPerturbationL2: 0.764760
+StateAttackAvgPerturbationLInf: 0.367027
+====== step 540 ======
+====== 2026-04-26 13:59:13 ======
+PacketLossRate: 15.23%
+NetworkThroughput: 516.216 Mbps
+BandwidthUtilization: 0.56%
+AvgPacketNodeVisits: 11.046
+CumulativeReward: 7.688077
+AverageInferenceTime: 0.160 ms
+AverageE2eDelay: 2.889 seconds
+AverageHopCount: 9.406 hops
+AverageComputingRatio: 16.34%
+ComputingWaitingTime: 2.510 seconds
+AverageEndingReward: 0.7793283541394187
+StateAttackApplyCount: 919
+StateAttackApplyRate: 51.17%
+StateAttackDecisionBiasRate: 64.09%
+StateAttackTargetHitRate: 30.90%
+StateAttackAvgPolicyValueDrop: 0.015530
+StateAttackAvgTargetValueGap: 0.022325
+StateAttackAvgPerturbationL2: 0.755129
+StateAttackAvgPerturbationLInf: 0.360489
+====== step 545 ======
+====== 2026-04-26 13:59:19 ======
+PacketLossRate: 10.64%
+NetworkThroughput: 453.241 Mbps
+BandwidthUtilization: 0.43%
+AvgPacketNodeVisits: 10.151
+CumulativeReward: 8.317607
+AverageInferenceTime: 0.141 ms
+AverageE2eDelay: 2.795 seconds
+AverageHopCount: 8.651 hops
+AverageComputingRatio: 15.51%
+ComputingWaitingTime: 2.390 seconds
+AverageEndingReward: 0.812419775962281
+StateAttackApplyCount: 772
+StateAttackApplyRate: 50.23%
+StateAttackDecisionBiasRate: 63.08%
+StateAttackTargetHitRate: 32.25%
+StateAttackAvgPolicyValueDrop: 0.016743
+StateAttackAvgTargetValueGap: 0.018915
+StateAttackAvgPerturbationL2: 0.734524
+StateAttackAvgPerturbationLInf: 0.342384
+====== step 550 ======
+====== 2026-04-26 13:59:25 ======
+PacketLossRate: 13.67%
+NetworkThroughput: 677.794 Mbps
+BandwidthUtilization: 0.45%
+AvgPacketNodeVisits: 11.708
+CumulativeReward: 5.609015
+AverageInferenceTime: 0.154 ms
+AverageE2eDelay: 2.687 seconds
+AverageHopCount: 9.925 hops
+AverageComputingRatio: 14.40%
+ComputingWaitingTime: 2.341 seconds
+AverageEndingReward: 0.7758399186846072
+StateAttackApplyCount: 832
+StateAttackApplyRate: 50.67%
+StateAttackDecisionBiasRate: 63.34%
+StateAttackTargetHitRate: 29.93%
+StateAttackAvgPolicyValueDrop: 0.015702
+StateAttackAvgTargetValueGap: 0.018663
+StateAttackAvgPerturbationL2: 0.799797
+StateAttackAvgPerturbationLInf: 0.384565
+====== step 555 ======
+====== 2026-04-26 13:59:31 ======
+PacketLossRate: 8.66%
+NetworkThroughput: 720.596 Mbps
+BandwidthUtilization: 0.54%
+AvgPacketNodeVisits: 10.872
+CumulativeReward: 6.262943
+AverageInferenceTime: 0.154 ms
+AverageE2eDelay: 2.837 seconds
+AverageHopCount: 9.328 hops
+AverageComputingRatio: 14.81%
+ComputingWaitingTime: 2.469 seconds
+AverageEndingReward: 0.7979237973935356
+StateAttackApplyCount: 734
+StateAttackApplyRate: 46.99%
+StateAttackDecisionBiasRate: 62.94%
+StateAttackTargetHitRate: 31.47%
+StateAttackAvgPolicyValueDrop: 0.011928
+StateAttackAvgTargetValueGap: 0.013868
+StateAttackAvgPerturbationL2: 0.822856
+StateAttackAvgPerturbationLInf: 0.394776
+====== step 560 ======
+====== 2026-04-26 13:59:37 ======
+PacketLossRate: 17.91%
+NetworkThroughput: 537.358 Mbps
+BandwidthUtilization: 0.52%
+AvgPacketNodeVisits: 11.309
+CumulativeReward: 3.837233
+AverageInferenceTime: 0.150 ms
+AverageE2eDelay: 2.757 seconds
+AverageHopCount: 9.927 hops
+AverageComputingRatio: 14.63%
+ComputingWaitingTime: 2.364 seconds
+AverageEndingReward: 0.7466427062955366
+StateAttackApplyCount: 817
+StateAttackApplyRate: 49.58%
+StateAttackDecisionBiasRate: 62.42%
+StateAttackTargetHitRate: 29.25%
+StateAttackAvgPolicyValueDrop: 0.016284
+StateAttackAvgTargetValueGap: 0.021067
+StateAttackAvgPerturbationL2: 0.832095
+StateAttackAvgPerturbationLInf: 0.394032
+====== step 565 ======
+====== 2026-04-26 13:59:43 ======
+PacketLossRate: 11.03%
+NetworkThroughput: 549.643 Mbps
+BandwidthUtilization: 0.52%
+AvgPacketNodeVisits: 11.284
+CumulativeReward: 5.551018
+AverageInferenceTime: 0.148 ms
+AverageE2eDelay: 2.698 seconds
+AverageHopCount: 10.231 hops
+AverageComputingRatio: 14.35%
+ComputingWaitingTime: 2.245 seconds
+AverageEndingReward: 0.8318925534511857
+StateAttackApplyCount: 833
+StateAttackApplyRate: 51.01%
+StateAttackDecisionBiasRate: 60.98%
+StateAttackTargetHitRate: 29.53%
+StateAttackAvgPolicyValueDrop: 0.014231
+StateAttackAvgTargetValueGap: 0.015895
+StateAttackAvgPerturbationL2: 0.744279
+StateAttackAvgPerturbationLInf: 0.348517
+====== step 570 ======
+====== 2026-04-26 13:59:49 ======
+PacketLossRate: 12.50%
+NetworkThroughput: 625.712 Mbps
+BandwidthUtilization: 0.50%
+AvgPacketNodeVisits: 11.927
+CumulativeReward: 5.916096
+AverageInferenceTime: 0.146 ms
+AverageE2eDelay: 2.631 seconds
+AverageHopCount: 9.438 hops
+AverageComputingRatio: 13.75%
+ComputingWaitingTime: 2.252 seconds
+AverageEndingReward: 0.7796572134143639
+StateAttackApplyCount: 801
+StateAttackApplyRate: 50.35%
+StateAttackDecisionBiasRate: 61.55%
+StateAttackTargetHitRate: 30.21%
+StateAttackAvgPolicyValueDrop: 0.016191
+StateAttackAvgTargetValueGap: 0.019537
+StateAttackAvgPerturbationL2: 0.758980
+StateAttackAvgPerturbationLInf: 0.362038
+====== step 575 ======
+====== 2026-04-26 13:59:56 ======
+PacketLossRate: 12.71%
+NetworkThroughput: 501.987 Mbps
+BandwidthUtilization: 0.49%
+AvgPacketNodeVisits: 12.219
+CumulativeReward: 1.773461
+AverageInferenceTime: 0.147 ms
+AverageE2eDelay: 2.914 seconds
+AverageHopCount: 10.301 hops
+AverageComputingRatio: 14.40%
+ComputingWaitingTime: 2.473 seconds
+AverageEndingReward: 0.6641960620192874
+StateAttackApplyCount: 860
+StateAttackApplyRate: 51.59%
+StateAttackDecisionBiasRate: 63.95%
+StateAttackTargetHitRate: 31.16%
+StateAttackAvgPolicyValueDrop: 0.024292
+StateAttackAvgTargetValueGap: 0.030613
+StateAttackAvgPerturbationL2: 0.754727
+StateAttackAvgPerturbationLInf: 0.353155
+====== step 580 ======
+====== 2026-04-26 14:00:03 ======
+PacketLossRate: 16.42%
+NetworkThroughput: 688.291 Mbps
+BandwidthUtilization: 0.44%
+AvgPacketNodeVisits: 12.095
+CumulativeReward: 1.250054
+AverageInferenceTime: 0.144 ms
+AverageE2eDelay: 2.846 seconds
+AverageHopCount: 10.295 hops
+AverageComputingRatio: 15.60%
+ComputingWaitingTime: 2.480 seconds
+AverageEndingReward: 0.6660285558486149
+StateAttackApplyCount: 887
+StateAttackApplyRate: 50.14%
+StateAttackDecisionBiasRate: 61.56%
+StateAttackTargetHitRate: 31.91%
+StateAttackAvgPolicyValueDrop: 0.020015
+StateAttackAvgTargetValueGap: 0.022200
+StateAttackAvgPerturbationL2: 0.785442
+StateAttackAvgPerturbationLInf: 0.367876
+====== step 585 ======
+====== 2026-04-26 14:00:10 ======
+PacketLossRate: 15.56%
+NetworkThroughput: 425.262 Mbps
+BandwidthUtilization: 0.47%
+AvgPacketNodeVisits: 12.179
+CumulativeReward: 3.534929
+AverageInferenceTime: 0.157 ms
+AverageE2eDelay: 2.940 seconds
+AverageHopCount: 10.184 hops
+AverageComputingRatio: 15.65%
+ComputingWaitingTime: 2.528 seconds
+AverageEndingReward: 0.8015404230891432
+StateAttackApplyCount: 814
+StateAttackApplyRate: 50.50%
+StateAttackDecisionBiasRate: 64.25%
+StateAttackTargetHitRate: 30.34%
+StateAttackAvgPolicyValueDrop: 0.017385
+StateAttackAvgTargetValueGap: 0.018613
+StateAttackAvgPerturbationL2: 0.793866
+StateAttackAvgPerturbationLInf: 0.391245
+====== step 590 ======
+====== 2026-04-26 14:00:16 ======
+PacketLossRate: 16.08%
+NetworkThroughput: 550.291 Mbps
+BandwidthUtilization: 0.48%
+AvgPacketNodeVisits: 10.350
+CumulativeReward: 5.470625
+AverageInferenceTime: 0.150 ms
+AverageE2eDelay: 2.856 seconds
+AverageHopCount: 9.175 hops
+AverageComputingRatio: 17.45%
+ComputingWaitingTime: 2.497 seconds
+AverageEndingReward: 0.7214455126712964
+StateAttackApplyCount: 881
+StateAttackApplyRate: 50.49%
+StateAttackDecisionBiasRate: 62.32%
+StateAttackTargetHitRate: 29.51%
+StateAttackAvgPolicyValueDrop: 0.017684
+StateAttackAvgTargetValueGap: 0.022408
+StateAttackAvgPerturbationL2: 0.758973
+StateAttackAvgPerturbationLInf: 0.359892
+====== step 595 ======
+====== 2026-04-26 14:00:23 ======
+PacketLossRate: 20.95%
+NetworkThroughput: 572.377 Mbps
+BandwidthUtilization: 0.50%
+AvgPacketNodeVisits: 11.960
+CumulativeReward: 2.226031
+AverageInferenceTime: 0.154 ms
+AverageE2eDelay: 2.963 seconds
+AverageHopCount: 9.444 hops
+AverageComputingRatio: 16.53%
+ComputingWaitingTime: 2.608 seconds
+AverageEndingReward: 0.6496875369507243
+StateAttackApplyCount: 931
+StateAttackApplyRate: 48.72%
+StateAttackDecisionBiasRate: 64.98%
+StateAttackTargetHitRate: 32.87%
+StateAttackAvgPolicyValueDrop: 0.018262
+StateAttackAvgTargetValueGap: 0.054086
+StateAttackAvgPerturbationL2: 0.750748
+StateAttackAvgPerturbationLInf: 0.357902
+====== step 600 ======
+====== 2026-04-26 14:00:30 ======
+PacketLossRate: 12.16%
+NetworkThroughput: 532.703 Mbps
+BandwidthUtilization: 0.57%
+AvgPacketNodeVisits: 10.856
+CumulativeReward: 6.040577
+AverageInferenceTime: 0.136 ms
+AverageE2eDelay: 2.903 seconds
+AverageHopCount: 10.746 hops
+AverageComputingRatio: 17.55%
+ComputingWaitingTime: 2.466 seconds
+AverageEndingReward: 0.8238745072007846
+StateAttackApplyCount: 918
+StateAttackApplyRate: 51.26%
+StateAttackDecisionBiasRate: 64.92%
+StateAttackTargetHitRate: 29.63%
+StateAttackAvgPolicyValueDrop: 0.019963
+StateAttackAvgTargetValueGap: 0.027170
+StateAttackAvgPerturbationL2: 0.815225
+StateAttackAvgPerturbationLInf: 0.392373
+====== step 605 ======
+====== 2026-04-26 14:00:38 ======
+PacketLossRate: 13.89%
+NetworkThroughput: 617.666 Mbps
+BandwidthUtilization: 0.54%
+AvgPacketNodeVisits: 12.288
+CumulativeReward: 6.308014
+AverageInferenceTime: 0.160 ms
+AverageE2eDelay: 2.770 seconds
+AverageHopCount: 9.734 hops
+AverageComputingRatio: 16.25%
+ComputingWaitingTime: 2.376 seconds
+AverageEndingReward: 0.7432547782667086
+StateAttackApplyCount: 857
+StateAttackApplyRate: 49.08%
+StateAttackDecisionBiasRate: 62.66%
+StateAttackTargetHitRate: 28.59%
+StateAttackAvgPolicyValueDrop: 0.021763
+StateAttackAvgTargetValueGap: 0.051089
+StateAttackAvgPerturbationL2: 0.789900
+StateAttackAvgPerturbationLInf: 0.388444
+====== step 610 ======
+====== 2026-04-26 14:00:45 ======
+PacketLossRate: 13.73%
+NetworkThroughput: 751.243 Mbps
+BandwidthUtilization: 0.51%
+AvgPacketNodeVisits: 10.454
+CumulativeReward: 6.116671
+AverageInferenceTime: 0.148 ms
+AverageE2eDelay: 2.815 seconds
+AverageHopCount: 8.818 hops
+AverageComputingRatio: 15.79%
+ComputingWaitingTime: 2.453 seconds
+AverageEndingReward: 0.7484997832344511
+StateAttackApplyCount: 857
+StateAttackApplyRate: 49.80%
+StateAttackDecisionBiasRate: 57.53%
+StateAttackTargetHitRate: 26.60%
+StateAttackAvgPolicyValueDrop: 0.017714
+StateAttackAvgTargetValueGap: 0.070335
+StateAttackAvgPerturbationL2: 0.747934
+StateAttackAvgPerturbationLInf: 0.359584
+====== step 615 ======
+====== 2026-04-26 14:00:51 ======
+PacketLossRate: 14.93%
+NetworkThroughput: 699.494 Mbps
+BandwidthUtilization: 0.44%
+AvgPacketNodeVisits: 11.138
+CumulativeReward: 7.587960
+AverageInferenceTime: 0.155 ms
+AverageE2eDelay: 2.776 seconds
+AverageHopCount: 9.544 hops
+AverageComputingRatio: 15.05%
+ComputingWaitingTime: 2.372 seconds
+AverageEndingReward: 0.8097020539105503
+StateAttackApplyCount: 779
+StateAttackApplyRate: 49.87%
+StateAttackDecisionBiasRate: 58.54%
+StateAttackTargetHitRate: 30.68%
+StateAttackAvgPolicyValueDrop: 0.022456
+StateAttackAvgTargetValueGap: 0.027750
+StateAttackAvgPerturbationL2: 0.692848
+StateAttackAvgPerturbationLInf: 0.327668
+====== step 620 ======
+====== 2026-04-26 14:00:58 ======
+PacketLossRate: 15.17%
+NetworkThroughput: 648.173 Mbps
+BandwidthUtilization: 0.51%
+AvgPacketNodeVisits: 9.753
+CumulativeReward: 2.797971
+AverageInferenceTime: 0.158 ms
+AverageE2eDelay: 2.724 seconds
+AverageHopCount: 8.772 hops
+AverageComputingRatio: 15.19%
+ComputingWaitingTime: 2.354 seconds
+AverageEndingReward: 0.8238831919802537
+StateAttackApplyCount: 740
+StateAttackApplyRate: 47.83%
+StateAttackDecisionBiasRate: 63.11%
+StateAttackTargetHitRate: 30.14%
+StateAttackAvgPolicyValueDrop: 0.013279
+StateAttackAvgTargetValueGap: 0.025268
+StateAttackAvgPerturbationL2: 0.804664
+StateAttackAvgPerturbationLInf: 0.381284
+====== step 625 ======
+====== 2026-04-26 14:01:04 ======
+PacketLossRate: 20.29%
+NetworkThroughput: 660.121 Mbps
+BandwidthUtilization: 0.55%
+AvgPacketNodeVisits: 11.203
+CumulativeReward: 4.750933
+AverageInferenceTime: 0.144 ms
+AverageE2eDelay: 2.809 seconds
+AverageHopCount: 9.164 hops
+AverageComputingRatio: 15.65%
+ComputingWaitingTime: 2.396 seconds
+AverageEndingReward: 0.696959690735357
+StateAttackApplyCount: 761
+StateAttackApplyRate: 47.56%
+StateAttackDecisionBiasRate: 67.67%
+StateAttackTargetHitRate: 32.33%
+StateAttackAvgPolicyValueDrop: 0.025775
+StateAttackAvgTargetValueGap: 0.029400
+StateAttackAvgPerturbationL2: 0.780911
+StateAttackAvgPerturbationLInf: 0.377647
+====== step 630 ======
+====== 2026-04-26 14:01:12 ======
+PacketLossRate: 11.19%
+NetworkThroughput: 652.709 Mbps
+BandwidthUtilization: 0.53%
+AvgPacketNodeVisits: 10.385
+CumulativeReward: 4.387888
+AverageInferenceTime: 0.156 ms
+AverageE2eDelay: 2.809 seconds
+AverageHopCount: 9.580 hops
+AverageComputingRatio: 14.86%
+ComputingWaitingTime: 2.383 seconds
+AverageEndingReward: 0.7687017333307749
+StateAttackApplyCount: 831
+StateAttackApplyRate: 50.18%
+StateAttackDecisionBiasRate: 62.70%
+StateAttackTargetHitRate: 31.17%
+StateAttackAvgPolicyValueDrop: 0.014817
+StateAttackAvgTargetValueGap: 0.025097
+StateAttackAvgPerturbationL2: 0.803882
+StateAttackAvgPerturbationLInf: 0.387197
+====== step 635 ======
+====== 2026-04-26 14:01:21 ======
+PacketLossRate: 6.80%
+NetworkThroughput: 675.420 Mbps
+BandwidthUtilization: 0.67%
+AvgPacketNodeVisits: 12.007
+CumulativeReward: 4.544244
+AverageInferenceTime: 0.161 ms
+AverageE2eDelay: 2.799 seconds
+AverageHopCount: 10.686 hops
+AverageComputingRatio: 15.60%
+ComputingWaitingTime: 2.337 seconds
+AverageEndingReward: 0.8080988877914224
+StateAttackApplyCount: 974
+StateAttackApplyRate: 50.89%
+StateAttackDecisionBiasRate: 64.17%
+StateAttackTargetHitRate: 29.47%
+StateAttackAvgPolicyValueDrop: 0.012956
+StateAttackAvgTargetValueGap: 0.036546
+StateAttackAvgPerturbationL2: 0.778169
+StateAttackAvgPerturbationLInf: 0.370717
+====== step 640 ======
+====== 2026-04-26 14:01:28 ======
+PacketLossRate: 6.47%
+NetworkThroughput: 595.838 Mbps
+BandwidthUtilization: 0.52%
+AvgPacketNodeVisits: 11.231
+CumulativeReward: 5.166280
+AverageInferenceTime: 0.144 ms
+AverageE2eDelay: 2.827 seconds
+AverageHopCount: 10.408 hops
+AverageComputingRatio: 16.02%
+ComputingWaitingTime: 2.440 seconds
+AverageEndingReward: 0.8268501423128534
+StateAttackApplyCount: 884
+StateAttackApplyRate: 49.64%
+StateAttackDecisionBiasRate: 65.27%
+StateAttackTargetHitRate: 32.13%
+StateAttackAvgPolicyValueDrop: 0.014129
+StateAttackAvgTargetValueGap: 0.015711
+StateAttackAvgPerturbationL2: 0.724970
+StateAttackAvgPerturbationLInf: 0.337312
+====== step 645 ======
+====== 2026-04-26 14:01:36 ======
+PacketLossRate: 7.95%
+NetworkThroughput: 588.242 Mbps
+BandwidthUtilization: 0.55%
+AvgPacketNodeVisits: 11.730
+CumulativeReward: 5.454832
+AverageInferenceTime: 0.157 ms
+AverageE2eDelay: 2.856 seconds
+AverageHopCount: 9.158 hops
+AverageComputingRatio: 15.65%
+ComputingWaitingTime: 2.455 seconds
+AverageEndingReward: 0.774544361753954
+StateAttackApplyCount: 880
+StateAttackApplyRate: 50.40%
+StateAttackDecisionBiasRate: 60.57%
+StateAttackTargetHitRate: 29.77%
+StateAttackAvgPolicyValueDrop: 0.020987
+StateAttackAvgTargetValueGap: 0.022822
+StateAttackAvgPerturbationL2: 0.769189
+StateAttackAvgPerturbationLInf: 0.360679
+====== step 650 ======
+====== 2026-04-26 14:01:44 ======
+PacketLossRate: 9.93%
+NetworkThroughput: 486.149 Mbps
+BandwidthUtilization: 0.55%
+AvgPacketNodeVisits: 11.206
+CumulativeReward: 6.749857
+AverageInferenceTime: 0.150 ms
+AverageE2eDelay: 2.918 seconds
+AverageHopCount: 9.283 hops
+AverageComputingRatio: 14.91%
+ComputingWaitingTime: 2.521 seconds
+AverageEndingReward: 0.7916250754513474
+StateAttackApplyCount: 828
+StateAttackApplyRate: 50.15%
+StateAttackDecisionBiasRate: 62.08%
+StateAttackTargetHitRate: 29.47%
+StateAttackAvgPolicyValueDrop: 0.016610
+StateAttackAvgTargetValueGap: 0.023650
+StateAttackAvgPerturbationL2: 0.772970
+StateAttackAvgPerturbationLInf: 0.369329
+====== step 655 ======
+====== 2026-04-26 14:01:51 ======
+PacketLossRate: 11.54%
+NetworkThroughput: 458.160 Mbps
+BandwidthUtilization: 0.38%
+AvgPacketNodeVisits: 10.707
+CumulativeReward: 6.864884
+AverageInferenceTime: 0.150 ms
+AverageE2eDelay: 2.824 seconds
+AverageHopCount: 9.574 hops
+AverageComputingRatio: 14.77%
+ComputingWaitingTime: 2.443 seconds
+AverageEndingReward: 0.7565759115125096
+StateAttackApplyCount: 784
+StateAttackApplyRate: 50.94%
+StateAttackDecisionBiasRate: 62.50%
+StateAttackTargetHitRate: 31.63%
+StateAttackAvgPolicyValueDrop: 0.014281
+StateAttackAvgTargetValueGap: 0.017325
+StateAttackAvgPerturbationL2: 0.755880
+StateAttackAvgPerturbationLInf: 0.365249
+====== step 660 ======
+====== 2026-04-26 14:01:59 ======
+PacketLossRate: 5.88%
+NetworkThroughput: 572.492 Mbps
+BandwidthUtilization: 0.56%
+AvgPacketNodeVisits: 10.694
+CumulativeReward: 5.467085
+AverageInferenceTime: 0.157 ms
+AverageE2eDelay: 2.822 seconds
+AverageHopCount: 9.609 hops
+AverageComputingRatio: 16.90%
+ComputingWaitingTime: 2.458 seconds
+AverageEndingReward: 0.7977301181755894
+StateAttackApplyCount: 828
+StateAttackApplyRate: 48.71%
+StateAttackDecisionBiasRate: 62.92%
+StateAttackTargetHitRate: 30.92%
+StateAttackAvgPolicyValueDrop: 0.015030
+StateAttackAvgTargetValueGap: 0.019853
+StateAttackAvgPerturbationL2: 0.796822
+StateAttackAvgPerturbationLInf: 0.378950
+====== step 665 ======
+====== 2026-04-26 14:02:08 ======
+PacketLossRate: 10.00%
+NetworkThroughput: 695.213 Mbps
+BandwidthUtilization: 0.66%
+AvgPacketNodeVisits: 12.637
+CumulativeReward: 6.612397
+AverageInferenceTime: 0.141 ms
+AverageE2eDelay: 2.997 seconds
+AverageHopCount: 10.236 hops
+AverageComputingRatio: 17.69%
+ComputingWaitingTime: 2.548 seconds
+AverageEndingReward: 0.6821181679729273
+StateAttackApplyCount: 1085
+StateAttackApplyRate: 50.09%
+StateAttackDecisionBiasRate: 65.16%
+StateAttackTargetHitRate: 31.71%
+StateAttackAvgPolicyValueDrop: 0.020096
+StateAttackAvgTargetValueGap: 0.022495
+StateAttackAvgPerturbationL2: 0.812579
+StateAttackAvgPerturbationLInf: 0.388447
+====== step 670 ======
+====== 2026-04-26 14:02:17 ======
+PacketLossRate: 9.15%
+NetworkThroughput: 797.739 Mbps
+BandwidthUtilization: 0.60%
+AvgPacketNodeVisits: 10.899
+CumulativeReward: 5.346118
+AverageInferenceTime: 0.150 ms
+AverageE2eDelay: 2.869 seconds
+AverageHopCount: 9.791 hops
+AverageComputingRatio: 17.27%
+ComputingWaitingTime: 2.446 seconds
+AverageEndingReward: 0.7666601786893592
+StateAttackApplyCount: 926
+StateAttackApplyRate: 49.76%
+StateAttackDecisionBiasRate: 65.55%
+StateAttackTargetHitRate: 30.99%
+StateAttackAvgPolicyValueDrop: 0.018760
+StateAttackAvgTargetValueGap: 0.021746
+StateAttackAvgPerturbationL2: 0.777472
+StateAttackAvgPerturbationLInf: 0.366248
+====== step 675 ======
+====== 2026-04-26 14:02:25 ======
+PacketLossRate: 10.56%
+NetworkThroughput: 660.033 Mbps
+BandwidthUtilization: 0.62%
+AvgPacketNodeVisits: 13.026
+CumulativeReward: 5.587877
+AverageInferenceTime: 0.144 ms
+AverageE2eDelay: 2.857 seconds
+AverageHopCount: 10.174 hops
+AverageComputingRatio: 16.76%
+ComputingWaitingTime: 2.451 seconds
+AverageEndingReward: 0.7382167612939455
+StateAttackApplyCount: 1069
+StateAttackApplyRate: 49.72%
+StateAttackDecisionBiasRate: 67.54%
+StateAttackTargetHitRate: 31.71%
+StateAttackAvgPolicyValueDrop: 0.018826
+StateAttackAvgTargetValueGap: 0.016844
+StateAttackAvgPerturbationL2: 0.755914
+StateAttackAvgPerturbationLInf: 0.353786
+====== step 680 ======
+====== 2026-04-26 14:02:34 ======
+PacketLossRate: 7.69%
+NetworkThroughput: 553.600 Mbps
+BandwidthUtilization: 0.66%
+AvgPacketNodeVisits: 10.450
+CumulativeReward: 2.800415
+AverageInferenceTime: 0.160 ms
+AverageE2eDelay: 2.769 seconds
+AverageHopCount: 10.000 hops
+AverageComputingRatio: 17.59%
+ComputingWaitingTime: 2.369 seconds
+AverageEndingReward: 0.7791242273444958
+StateAttackApplyCount: 967
+StateAttackApplyRate: 50.08%
+StateAttackDecisionBiasRate: 65.36%
+StateAttackTargetHitRate: 30.71%
+StateAttackAvgPolicyValueDrop: 0.020370
+StateAttackAvgTargetValueGap: 0.024147
+StateAttackAvgPerturbationL2: 0.818511
+StateAttackAvgPerturbationLInf: 0.394155
+====== step 685 ======
+====== 2026-04-26 14:02:41 ======
+PacketLossRate: 9.88%
+NetworkThroughput: 603.999 Mbps
+BandwidthUtilization: 0.60%
+AvgPacketNodeVisits: 12.615
+CumulativeReward: 3.719790
+AverageInferenceTime: 0.134 ms
+AverageE2eDelay: 2.991 seconds
+AverageHopCount: 9.726 hops
+AverageComputingRatio: 18.52%
+ComputingWaitingTime: 2.548 seconds
+AverageEndingReward: 0.783260514718566
+StateAttackApplyCount: 967
+StateAttackApplyRate: 49.59%
+StateAttackDecisionBiasRate: 62.67%
+StateAttackTargetHitRate: 28.54%
+StateAttackAvgPolicyValueDrop: 0.017372
+StateAttackAvgTargetValueGap: 0.017949
+StateAttackAvgPerturbationL2: 0.822167
+StateAttackAvgPerturbationLInf: 0.386161
+====== step 690 ======
+====== 2026-04-26 14:02:49 ======
+PacketLossRate: 13.33%
+NetworkThroughput: 499.741 Mbps
+BandwidthUtilization: 0.50%
+AvgPacketNodeVisits: 12.510
+CumulativeReward: 4.295833
+AverageInferenceTime: 0.145 ms
+AverageE2eDelay: 3.051 seconds
+AverageHopCount: 10.238 hops
+AverageComputingRatio: 16.30%
+ComputingWaitingTime: 2.674 seconds
+AverageEndingReward: 0.7362982825322888
+StateAttackApplyCount: 944
+StateAttackApplyRate: 48.56%
+StateAttackDecisionBiasRate: 66.31%
+StateAttackTargetHitRate: 29.03%
+StateAttackAvgPolicyValueDrop: 0.020162
+StateAttackAvgTargetValueGap: 0.022679
+StateAttackAvgPerturbationL2: 0.784714
+StateAttackAvgPerturbationLInf: 0.370268
+====== step 695 ======
+====== 2026-04-26 14:03:00 ======
+PacketLossRate: 15.00%
+NetworkThroughput: 495.044 Mbps
+BandwidthUtilization: 0.60%
+AvgPacketNodeVisits: 13.338
+CumulativeReward: 5.417527
+AverageInferenceTime: 0.172 ms
+AverageE2eDelay: 2.888 seconds
+AverageHopCount: 11.664 hops
+AverageComputingRatio: 15.93%
+ComputingWaitingTime: 2.462 seconds
+AverageEndingReward: 0.7121415374528318
+StateAttackApplyCount: 978
+StateAttackApplyRate: 49.57%
+StateAttackDecisionBiasRate: 66.77%
+StateAttackTargetHitRate: 34.36%
+StateAttackAvgPolicyValueDrop: 0.021182
+StateAttackAvgTargetValueGap: 0.018988
+StateAttackAvgPerturbationL2: 0.758738
+StateAttackAvgPerturbationLInf: 0.360595
+====== step 700 ======
+====== 2026-04-26 14:03:07 ======
+PacketLossRate: 14.50%
+NetworkThroughput: 508.700 Mbps
+BandwidthUtilization: 0.44%
+AvgPacketNodeVisits: 11.839
+CumulativeReward: 4.624231
+AverageInferenceTime: 0.157 ms
+AverageE2eDelay: 3.066 seconds
+AverageHopCount: 9.250 hops
+AverageComputingRatio: 15.23%
+ComputingWaitingTime: 2.665 seconds
+AverageEndingReward: 0.706537567039941
+StateAttackApplyCount: 752
+StateAttackApplyRate: 47.59%
+StateAttackDecisionBiasRate: 64.63%
+StateAttackTargetHitRate: 31.25%
+StateAttackAvgPolicyValueDrop: 0.020977
+StateAttackAvgTargetValueGap: 0.022577
+StateAttackAvgPerturbationL2: 0.770839
+StateAttackAvgPerturbationLInf: 0.375733
+====== step 705 ======
+====== 2026-04-26 14:03:15 ======
+PacketLossRate: 17.65%
+NetworkThroughput: 439.992 Mbps
+BandwidthUtilization: 0.51%
+AvgPacketNodeVisits: 11.597
+CumulativeReward: 4.746505
+AverageInferenceTime: 0.128 ms
+AverageE2eDelay: 3.027 seconds
+AverageHopCount: 10.020 hops
+AverageComputingRatio: 13.84%
+ComputingWaitingTime: 2.577 seconds
+AverageEndingReward: 0.7038196048814254
+StateAttackApplyCount: 773
+StateAttackApplyRate: 50.33%
+StateAttackDecisionBiasRate: 63.00%
+StateAttackTargetHitRate: 31.82%
+StateAttackAvgPolicyValueDrop: 0.022699
+StateAttackAvgTargetValueGap: 0.021679
+StateAttackAvgPerturbationL2: 0.719047
+StateAttackAvgPerturbationLInf: 0.340133
+====== step 710 ======
+====== 2026-04-26 14:03:22 ======
+PacketLossRate: 11.36%
+NetworkThroughput: 439.500 Mbps
+BandwidthUtilization: 0.41%
+AvgPacketNodeVisits: 10.014
+CumulativeReward: 3.688010
+AverageInferenceTime: 0.124 ms
+AverageE2eDelay: 2.865 seconds
+AverageHopCount: 9.504 hops
+AverageComputingRatio: 14.86%
+ComputingWaitingTime: 2.446 seconds
+AverageEndingReward: 0.7909651596712074
+StateAttackApplyCount: 757
+StateAttackApplyRate: 49.51%
+StateAttackDecisionBiasRate: 61.16%
+StateAttackTargetHitRate: 29.46%
+StateAttackAvgPolicyValueDrop: 0.018526
+StateAttackAvgTargetValueGap: 0.021427
+StateAttackAvgPerturbationL2: 0.824813
+StateAttackAvgPerturbationLInf: 0.391226
+====== step 715 ======
+====== 2026-04-26 14:03:29 ======
+PacketLossRate: 17.04%
+NetworkThroughput: 522.083 Mbps
+BandwidthUtilization: 0.47%
+AvgPacketNodeVisits: 10.949
+CumulativeReward: 4.854957
+AverageInferenceTime: 0.125 ms
+AverageE2eDelay: 2.689 seconds
+AverageHopCount: 10.036 hops
+AverageComputingRatio: 14.86%
+ComputingWaitingTime: 2.339 seconds
+AverageEndingReward: 0.7874770729724001
+StateAttackApplyCount: 810
+StateAttackApplyRate: 50.25%
+StateAttackDecisionBiasRate: 62.84%
+StateAttackTargetHitRate: 28.27%
+StateAttackAvgPolicyValueDrop: 0.017344
+StateAttackAvgTargetValueGap: 0.019678
+StateAttackAvgPerturbationL2: 0.834011
+StateAttackAvgPerturbationLInf: 0.399680
+====== step 720 ======
+====== 2026-04-26 14:03:37 ======
+PacketLossRate: 11.27%
+NetworkThroughput: 475.301 Mbps
+BandwidthUtilization: 0.52%
+AvgPacketNodeVisits: 12.121
+CumulativeReward: 4.927209
+AverageInferenceTime: 0.123 ms
+AverageE2eDelay: 2.881 seconds
+AverageHopCount: 10.794 hops
+AverageComputingRatio: 15.83%
+ComputingWaitingTime: 2.468 seconds
+AverageEndingReward: 0.8099242386880101
+StateAttackApplyCount: 924
+StateAttackApplyRate: 50.69%
+StateAttackDecisionBiasRate: 61.69%
+StateAttackTargetHitRate: 28.90%
+StateAttackAvgPolicyValueDrop: 0.015738
+StateAttackAvgTargetValueGap: 0.015394
+StateAttackAvgPerturbationL2: 0.788835
+StateAttackAvgPerturbationLInf: 0.373655
+====== step 725 ======
+====== 2026-04-26 14:03:46 ======
+PacketLossRate: 17.45%
+NetworkThroughput: 510.532 Mbps
+BandwidthUtilization: 0.45%
+AvgPacketNodeVisits: 12.139
+CumulativeReward: 7.027187
+AverageInferenceTime: 0.142 ms
+AverageE2eDelay: 2.859 seconds
+AverageHopCount: 10.780 hops
+AverageComputingRatio: 15.19%
+ComputingWaitingTime: 2.473 seconds
+AverageEndingReward: 0.7784905366259928
+StateAttackApplyCount: 902
+StateAttackApplyRate: 50.50%
+StateAttackDecisionBiasRate: 64.75%
+StateAttackTargetHitRate: 32.37%
+StateAttackAvgPolicyValueDrop: 0.019007
+StateAttackAvgTargetValueGap: 0.023415
+StateAttackAvgPerturbationL2: 0.754553
+StateAttackAvgPerturbationLInf: 0.357316
+====== step 730 ======
+====== 2026-04-26 14:03:55 ======
+PacketLossRate: 12.23%
+NetworkThroughput: 498.336 Mbps
+BandwidthUtilization: 0.56%
+AvgPacketNodeVisits: 11.837
+CumulativeReward: 2.567702
+AverageInferenceTime: 0.152 ms
+AverageE2eDelay: 2.842 seconds
+AverageHopCount: 10.795 hops
+AverageComputingRatio: 17.18%
+ComputingWaitingTime: 2.472 seconds
+AverageEndingReward: 0.7922773264679704
+StateAttackApplyCount: 948
+StateAttackApplyRate: 49.04%
+StateAttackDecisionBiasRate: 64.77%
+StateAttackTargetHitRate: 30.27%
+StateAttackAvgPolicyValueDrop: 0.017429
+StateAttackAvgTargetValueGap: 0.016724
+StateAttackAvgPerturbationL2: 0.809656
+StateAttackAvgPerturbationLInf: 0.385377
+====== step 735 ======
+====== 2026-04-26 14:04:03 ======
+PacketLossRate: 15.86%
+NetworkThroughput: 645.665 Mbps
+BandwidthUtilization: 0.60%
+AvgPacketNodeVisits: 10.951
+CumulativeReward: 4.607025
+AverageInferenceTime: 0.148 ms
+AverageE2eDelay: 2.953 seconds
+AverageHopCount: 9.475 hops
+AverageComputingRatio: 16.85%
+ComputingWaitingTime: 2.507 seconds
+AverageEndingReward: 0.7481564189230451
+StateAttackApplyCount: 861
+StateAttackApplyRate: 50.68%
+StateAttackDecisionBiasRate: 64.58%
+StateAttackTargetHitRate: 32.52%
+StateAttackAvgPolicyValueDrop: 0.020839
+StateAttackAvgTargetValueGap: 0.023513
+StateAttackAvgPerturbationL2: 0.786617
+StateAttackAvgPerturbationLInf: 0.377965
+====== step 740 ======
+====== 2026-04-26 14:04:12 ======
+PacketLossRate: 12.68%
+NetworkThroughput: 592.754 Mbps
+BandwidthUtilization: 0.54%
+AvgPacketNodeVisits: 12.315
+CumulativeReward: 4.267311
+AverageInferenceTime: 0.144 ms
+AverageE2eDelay: 2.783 seconds
+AverageHopCount: 9.960 hops
+AverageComputingRatio: 14.68%
+ComputingWaitingTime: 2.343 seconds
+AverageEndingReward: 0.7580556286332827
+StateAttackApplyCount: 865
+StateAttackApplyRate: 50.14%
+StateAttackDecisionBiasRate: 63.01%
+StateAttackTargetHitRate: 31.68%
+StateAttackAvgPolicyValueDrop: 0.020118
+StateAttackAvgTargetValueGap: 0.021114
+StateAttackAvgPerturbationL2: 0.815220
+StateAttackAvgPerturbationLInf: 0.384477
+====== step 745 ======
+====== 2026-04-26 14:04:21 ======
+PacketLossRate: 14.50%
+NetworkThroughput: 762.258 Mbps
+BandwidthUtilization: 0.61%
+AvgPacketNodeVisits: 12.197
+CumulativeReward: 3.885662
+AverageInferenceTime: 0.154 ms
+AverageE2eDelay: 2.879 seconds
+AverageHopCount: 10.482 hops
+AverageComputingRatio: 14.81%
+ComputingWaitingTime: 2.434 seconds
+AverageEndingReward: 0.6838453717792039
+StateAttackApplyCount: 883
+StateAttackApplyRate: 49.52%
+StateAttackDecisionBiasRate: 61.95%
+StateAttackTargetHitRate: 33.30%
+StateAttackAvgPolicyValueDrop: 0.021706
+StateAttackAvgTargetValueGap: 0.024336
+StateAttackAvgPerturbationL2: 0.743442
+StateAttackAvgPerturbationLInf: 0.360027
+====== step 750 ======
+====== 2026-04-26 14:04:31 ======
+PacketLossRate: 18.80%
+NetworkThroughput: 450.543 Mbps
+BandwidthUtilization: 0.74%
+AvgPacketNodeVisits: 12.500
+CumulativeReward: 6.482572
+AverageInferenceTime: 0.144 ms
+AverageE2eDelay: 2.734 seconds
+AverageHopCount: 10.574 hops
+AverageComputingRatio: 15.83%
+ComputingWaitingTime: 2.289 seconds
+AverageEndingReward: 0.6589472451351648
+StateAttackApplyCount: 985
+StateAttackApplyRate: 50.31%
+StateAttackDecisionBiasRate: 62.23%
+StateAttackTargetHitRate: 28.53%
+StateAttackAvgPolicyValueDrop: 0.020406
+StateAttackAvgTargetValueGap: 0.026526
+StateAttackAvgPerturbationL2: 0.800413
+StateAttackAvgPerturbationLInf: 0.383988
+====== step 755 ======
+====== 2026-04-26 14:04:42 ======
+PacketLossRate: 15.29%
+NetworkThroughput: 612.176 Mbps
+BandwidthUtilization: 0.54%
+AvgPacketNodeVisits: 13.835
+CumulativeReward: 5.595502
+AverageInferenceTime: 0.134 ms
+AverageE2eDelay: 2.951 seconds
+AverageHopCount: 11.632 hops
+AverageComputingRatio: 15.37%
+ComputingWaitingTime: 2.455 seconds
+AverageEndingReward: 0.7131466801161753
+StateAttackApplyCount: 1014
+StateAttackApplyRate: 49.32%
+StateAttackDecisionBiasRate: 64.89%
+StateAttackTargetHitRate: 31.95%
+StateAttackAvgPolicyValueDrop: 0.020557
+StateAttackAvgTargetValueGap: 0.028895
+StateAttackAvgPerturbationL2: 0.795088
+StateAttackAvgPerturbationLInf: 0.370761
+====== step 760 ======
+====== 2026-04-26 14:04:50 ======
+PacketLossRate: 8.40%
+NetworkThroughput: 592.441 Mbps
+BandwidthUtilization: 0.47%
+AvgPacketNodeVisits: 11.178
+CumulativeReward: 6.350234
+AverageInferenceTime: 0.153 ms
+AverageE2eDelay: 2.678 seconds
+AverageHopCount: 9.875 hops
+AverageComputingRatio: 14.54%
+ComputingWaitingTime: 2.290 seconds
+AverageEndingReward: 0.8241583742267158
+StateAttackApplyCount: 776
+StateAttackApplyRate: 49.68%
+StateAttackDecisionBiasRate: 61.21%
+StateAttackTargetHitRate: 31.57%
+StateAttackAvgPolicyValueDrop: 0.015418
+StateAttackAvgTargetValueGap: 0.019962
+StateAttackAvgPerturbationL2: 0.771685
+StateAttackAvgPerturbationLInf: 0.375595
+====== step 765 ======
+====== 2026-04-26 14:04:59 ======
+PacketLossRate: 7.64%
+NetworkThroughput: 658.935 Mbps
+BandwidthUtilization: 0.52%
+AvgPacketNodeVisits: 11.748
+CumulativeReward: 8.577196
+AverageInferenceTime: 0.153 ms
+AverageE2eDelay: 2.773 seconds
+AverageHopCount: 10.910 hops
+AverageComputingRatio: 14.54%
+ComputingWaitingTime: 2.378 seconds
+AverageEndingReward: 0.8243050127143446
+StateAttackApplyCount: 910
+StateAttackApplyRate: 50.19%
+StateAttackDecisionBiasRate: 62.20%
+StateAttackTargetHitRate: 31.54%
+StateAttackAvgPolicyValueDrop: 0.015086
+StateAttackAvgTargetValueGap: 0.021838
+StateAttackAvgPerturbationL2: 0.810021
+StateAttackAvgPerturbationLInf: 0.389179
+====== step 770 ======
+====== 2026-04-26 14:05:08 ======
+PacketLossRate: 15.00%
+NetworkThroughput: 520.654 Mbps
+BandwidthUtilization: 0.50%
+AvgPacketNodeVisits: 11.900
+CumulativeReward: 4.388109
+AverageInferenceTime: 0.148 ms
+AverageE2eDelay: 2.817 seconds
+AverageHopCount: 10.891 hops
+AverageComputingRatio: 14.91%
+ComputingWaitingTime: 2.383 seconds
+AverageEndingReward: 0.7472450422443052
+StateAttackApplyCount: 915
+StateAttackApplyRate: 51.26%
+StateAttackDecisionBiasRate: 63.93%
+StateAttackTargetHitRate: 31.26%
+StateAttackAvgPolicyValueDrop: 0.016489
+StateAttackAvgTargetValueGap: 0.016009
+StateAttackAvgPerturbationL2: 0.801195
+StateAttackAvgPerturbationLInf: 0.383779
+====== step 775 ======
+====== 2026-04-26 14:05:18 ======
+PacketLossRate: 10.42%
+NetworkThroughput: 661.249 Mbps
+BandwidthUtilization: 0.61%
+AvgPacketNodeVisits: 11.224
+CumulativeReward: 8.382603
+AverageInferenceTime: 0.152 ms
+AverageE2eDelay: 2.609 seconds
+AverageHopCount: 9.543 hops
+AverageComputingRatio: 15.09%
+ComputingWaitingTime: 2.220 seconds
+AverageEndingReward: 0.7767553833349355
+StateAttackApplyCount: 871
+StateAttackApplyRate: 48.96%
+StateAttackDecisionBiasRate: 64.52%
+StateAttackTargetHitRate: 32.61%
+StateAttackAvgPolicyValueDrop: 0.018475
+StateAttackAvgTargetValueGap: 0.028217
+StateAttackAvgPerturbationL2: 0.782409
+StateAttackAvgPerturbationLInf: 0.365786
+====== step 780 ======
+====== 2026-04-26 14:05:28 ======
+PacketLossRate: 7.69%
+NetworkThroughput: 606.316 Mbps
+BandwidthUtilization: 0.59%
+AvgPacketNodeVisits: 11.808
+CumulativeReward: 5.349756
+AverageInferenceTime: 0.149 ms
+AverageE2eDelay: 2.845 seconds
+AverageHopCount: 11.924 hops
+AverageComputingRatio: 15.46%
+ComputingWaitingTime: 2.390 seconds
+AverageEndingReward: 0.8353984607310465
+StateAttackApplyCount: 960
+StateAttackApplyRate: 50.13%
+StateAttackDecisionBiasRate: 59.69%
+StateAttackTargetHitRate: 30.10%
+StateAttackAvgPolicyValueDrop: 0.015232
+StateAttackAvgTargetValueGap: 0.036335
+StateAttackAvgPerturbationL2: 0.820291
+StateAttackAvgPerturbationLInf: 0.391076
+====== step 785 ======
+====== 2026-04-26 14:05:40 ======
+PacketLossRate: 15.65%
+NetworkThroughput: 821.954 Mbps
+BandwidthUtilization: 0.73%
+AvgPacketNodeVisits: 11.882
+CumulativeReward: 4.710575
+AverageInferenceTime: 0.137 ms
+AverageE2eDelay: 2.798 seconds
+AverageHopCount: 10.363 hops
+AverageComputingRatio: 15.69%
+ComputingWaitingTime: 2.287 seconds
+AverageEndingReward: 0.7579763728517871
+StateAttackApplyCount: 971
+StateAttackApplyRate: 50.31%
+StateAttackDecisionBiasRate: 63.44%
+StateAttackTargetHitRate: 31.82%
+StateAttackAvgPolicyValueDrop: 0.016702
+StateAttackAvgTargetValueGap: 0.027868
+StateAttackAvgPerturbationL2: 0.812177
+StateAttackAvgPerturbationLInf: 0.384505
+====== step 790 ======
+====== 2026-04-26 14:05:51 ======
+PacketLossRate: 13.29%
+NetworkThroughput: 671.606 Mbps
+BandwidthUtilization: 0.65%
+AvgPacketNodeVisits: 12.106
+CumulativeReward: 6.038769
+AverageInferenceTime: 0.155 ms
+AverageE2eDelay: 2.838 seconds
+AverageHopCount: 9.745 hops
+AverageComputingRatio: 15.00%
+ComputingWaitingTime: 2.384 seconds
+AverageEndingReward: 0.7639502869930802
+StateAttackApplyCount: 931
+StateAttackApplyRate: 50.49%
+StateAttackDecisionBiasRate: 59.40%
+StateAttackTargetHitRate: 29.86%
+StateAttackAvgPolicyValueDrop: 0.017150
+StateAttackAvgTargetValueGap: 0.033360
+StateAttackAvgPerturbationL2: 0.772163
+StateAttackAvgPerturbationLInf: 0.362533
+====== step 795 ======
+====== 2026-04-26 14:06:00 ======
+PacketLossRate: 14.52%
+NetworkThroughput: 646.742 Mbps
+BandwidthUtilization: 0.66%
+AvgPacketNodeVisits: 9.535
+CumulativeReward: 4.229925
+AverageInferenceTime: 0.151 ms
+AverageE2eDelay: 2.918 seconds
+AverageHopCount: 9.566 hops
+AverageComputingRatio: 15.65%
+ComputingWaitingTime: 2.412 seconds
+AverageEndingReward: 0.8069895909405089
+StateAttackApplyCount: 694
+StateAttackApplyRate: 47.53%
+StateAttackDecisionBiasRate: 64.99%
+StateAttackTargetHitRate: 30.84%
+StateAttackAvgPolicyValueDrop: 0.014702
+StateAttackAvgTargetValueGap: 0.022020
+StateAttackAvgPerturbationL2: 0.826793
+StateAttackAvgPerturbationLInf: 0.396907
+====== step 800 ======
+====== 2026-04-26 14:06:12 ======
+PacketLossRate: 12.59%
+NetworkThroughput: 619.208 Mbps
+BandwidthUtilization: 0.55%
+AvgPacketNodeVisits: 13.811
+CumulativeReward: 4.836196
+AverageInferenceTime: 0.168 ms
+AverageE2eDelay: 3.021 seconds
+AverageHopCount: 10.872 hops
+AverageComputingRatio: 15.23%
+ComputingWaitingTime: 2.538 seconds
+AverageEndingReward: 0.7048869649962709
+StateAttackApplyCount: 954
+StateAttackApplyRate: 48.97%
+StateAttackDecisionBiasRate: 63.84%
+StateAttackTargetHitRate: 32.29%
+StateAttackAvgPolicyValueDrop: 0.021232
+StateAttackAvgTargetValueGap: 0.026479
+StateAttackAvgPerturbationL2: 0.764471
+StateAttackAvgPerturbationLInf: 0.352693
+====== step 805 ======
+====== 2026-04-26 14:06:22 ======
+PacketLossRate: 13.08%
+NetworkThroughput: 574.299 Mbps
+BandwidthUtilization: 0.52%
+AvgPacketNodeVisits: 12.154
+CumulativeReward: 4.048185
+AverageInferenceTime: 0.157 ms
+AverageE2eDelay: 2.702 seconds
+AverageHopCount: 10.080 hops
+AverageComputingRatio: 12.73%
+ComputingWaitingTime: 2.283 seconds
+AverageEndingReward: 0.7547088198879432
+StateAttackApplyCount: 825
+StateAttackApplyRate: 51.31%
+StateAttackDecisionBiasRate: 62.42%
+StateAttackTargetHitRate: 32.61%
+StateAttackAvgPolicyValueDrop: 0.019938
+StateAttackAvgTargetValueGap: 0.022055
+StateAttackAvgPerturbationL2: 0.784229
+StateAttackAvgPerturbationLInf: 0.371385
+====== step 810 ======
+====== 2026-04-26 14:06:32 ======
+PacketLossRate: 9.17%
+NetworkThroughput: 643.857 Mbps
+BandwidthUtilization: 0.59%
+AvgPacketNodeVisits: 14.250
+CumulativeReward: 5.367847
+AverageInferenceTime: 0.151 ms
+AverageE2eDelay: 2.682 seconds
+AverageHopCount: 11.303 hops
+AverageComputingRatio: 11.76%
+ComputingWaitingTime: 2.207 seconds
+AverageEndingReward: 0.7353394075905494
+StateAttackApplyCount: 881
+StateAttackApplyRate: 50.00%
+StateAttackDecisionBiasRate: 63.45%
+StateAttackTargetHitRate: 31.78%
+StateAttackAvgPolicyValueDrop: 0.021913
+StateAttackAvgTargetValueGap: 0.030644
+StateAttackAvgPerturbationL2: 0.751287
+StateAttackAvgPerturbationLInf: 0.349833
+====== step 815 ======
+====== 2026-04-26 14:06:43 ======
+PacketLossRate: 21.88%
+NetworkThroughput: 521.535 Mbps
+BandwidthUtilization: 0.57%
+AvgPacketNodeVisits: 11.068
+CumulativeReward: 2.675376
+AverageInferenceTime: 0.163 ms
+AverageE2eDelay: 2.892 seconds
+AverageHopCount: 9.660 hops
+AverageComputingRatio: 14.07%
+ComputingWaitingTime: 2.428 seconds
+AverageEndingReward: 0.7141732569404294
+StateAttackApplyCount: 806
+StateAttackApplyRate: 51.27%
+StateAttackDecisionBiasRate: 62.66%
+StateAttackTargetHitRate: 33.00%
+StateAttackAvgPolicyValueDrop: 0.017013
+StateAttackAvgTargetValueGap: 0.031460
+StateAttackAvgPerturbationL2: 0.748920
+StateAttackAvgPerturbationLInf: 0.347625
+====== step 820 ======
+====== 2026-04-26 14:06:55 ======
+PacketLossRate: 14.50%
+NetworkThroughput: 596.623 Mbps
+BandwidthUtilization: 0.61%
+AvgPacketNodeVisits: 10.980
+CumulativeReward: 4.150992
+AverageInferenceTime: 0.161 ms
+AverageE2eDelay: 3.001 seconds
+AverageHopCount: 10.911 hops
+AverageComputingRatio: 16.44%
+ComputingWaitingTime: 2.539 seconds
+AverageEndingReward: 0.745234379910283
+StateAttackApplyCount: 917
+StateAttackApplyRate: 52.76%
+StateAttackDecisionBiasRate: 61.94%
+StateAttackTargetHitRate: 30.97%
+StateAttackAvgPolicyValueDrop: 0.017952
+StateAttackAvgTargetValueGap: 0.025903
+StateAttackAvgPerturbationL2: 0.803521
+StateAttackAvgPerturbationLInf: 0.383815
+====== step 825 ======
+====== 2026-04-26 14:07:06 ======
+PacketLossRate: 11.51%
+NetworkThroughput: 484.708 Mbps
+BandwidthUtilization: 0.58%
+AvgPacketNodeVisits: 12.406
+CumulativeReward: 8.421806
+AverageInferenceTime: 0.158 ms
+AverageE2eDelay: 2.934 seconds
+AverageHopCount: 10.089 hops
+AverageComputingRatio: 15.56%
+ComputingWaitingTime: 2.511 seconds
+AverageEndingReward: 0.7886444767476749
+StateAttackApplyCount: 919
+StateAttackApplyRate: 51.83%
+StateAttackDecisionBiasRate: 60.50%
+StateAttackTargetHitRate: 30.58%
+StateAttackAvgPolicyValueDrop: 0.016097
+StateAttackAvgTargetValueGap: 0.021530
+StateAttackAvgPerturbationL2: 0.766347
+StateAttackAvgPerturbationLInf: 0.368125
+====== step 830 ======
+====== 2026-04-26 14:07:17 ======
+PacketLossRate: 10.77%
+NetworkThroughput: 614.452 Mbps
+BandwidthUtilization: 0.65%
+AvgPacketNodeVisits: 13.902
+CumulativeReward: 6.324746
+AverageInferenceTime: 0.159 ms
+AverageE2eDelay: 3.035 seconds
+AverageHopCount: 11.707 hops
+AverageComputingRatio: 14.26%
+ComputingWaitingTime: 2.505 seconds
+AverageEndingReward: 0.7483601352495255
+StateAttackApplyCount: 900
+StateAttackApplyRate: 49.32%
+StateAttackDecisionBiasRate: 63.56%
+StateAttackTargetHitRate: 32.22%
+StateAttackAvgPolicyValueDrop: 0.017764
+StateAttackAvgTargetValueGap: 0.020421
+StateAttackAvgPerturbationL2: 0.771880
+StateAttackAvgPerturbationLInf: 0.370017
+====== step 835 ======
+====== 2026-04-26 14:07:29 ======
+PacketLossRate: 17.83%
+NetworkThroughput: 497.403 Mbps
+BandwidthUtilization: 0.65%
+AvgPacketNodeVisits: 13.602
+CumulativeReward: 1.243131
+AverageInferenceTime: 0.169 ms
+AverageE2eDelay: 2.991 seconds
+AverageHopCount: 11.047 hops
+AverageComputingRatio: 14.81%
+ComputingWaitingTime: 2.454 seconds
+AverageEndingReward: 0.7137203597108674
+StateAttackApplyCount: 903
+StateAttackApplyRate: 48.89%
+StateAttackDecisionBiasRate: 62.57%
+StateAttackTargetHitRate: 31.78%
+StateAttackAvgPolicyValueDrop: 0.015849
+StateAttackAvgTargetValueGap: 0.021405
+StateAttackAvgPerturbationL2: 0.746264
+StateAttackAvgPerturbationLInf: 0.345320
+====== step 840 ======
+====== 2026-04-26 14:07:41 ======
+PacketLossRate: 18.18%
+NetworkThroughput: 744.519 Mbps
+BandwidthUtilization: 0.70%
+AvgPacketNodeVisits: 13.153
+CumulativeReward: 2.472152
+AverageInferenceTime: 0.159 ms
+AverageE2eDelay: 3.003 seconds
+AverageHopCount: 11.590 hops
+AverageComputingRatio: 14.12%
+ComputingWaitingTime: 2.419 seconds
+AverageEndingReward: 0.7045048535960649
+StateAttackApplyCount: 917
+StateAttackApplyRate: 47.79%
+StateAttackDecisionBiasRate: 62.81%
+StateAttackTargetHitRate: 29.66%
+StateAttackAvgPolicyValueDrop: 0.020015
+StateAttackAvgTargetValueGap: 0.028621
+StateAttackAvgPerturbationL2: 0.787140
+StateAttackAvgPerturbationLInf: 0.373909
+====== step 845 ======
+====== 2026-04-26 14:07:54 ======
+PacketLossRate: 15.91%
+NetworkThroughput: 582.523 Mbps
+BandwidthUtilization: 0.72%
+AvgPacketNodeVisits: 12.669
+CumulativeReward: 3.924710
+AverageInferenceTime: 0.147 ms
+AverageE2eDelay: 2.702 seconds
+AverageHopCount: 9.541 hops
+AverageComputingRatio: 12.82%
+ComputingWaitingTime: 2.198 seconds
+AverageEndingReward: 0.7046238915774853
+StateAttackApplyCount: 906
+StateAttackApplyRate: 50.45%
+StateAttackDecisionBiasRate: 62.47%
+StateAttackTargetHitRate: 31.24%
+StateAttackAvgPolicyValueDrop: 0.020499
+StateAttackAvgTargetValueGap: 0.024242
+StateAttackAvgPerturbationL2: 0.755385
+StateAttackAvgPerturbationLInf: 0.361836
+====== step 850 ======
+====== 2026-04-26 14:08:08 ======
+PacketLossRate: 17.74%
+NetworkThroughput: 740.036 Mbps
+BandwidthUtilization: 0.58%
+AvgPacketNodeVisits: 12.469
+CumulativeReward: 3.029038
+AverageInferenceTime: 0.169 ms
+AverageE2eDelay: 2.726 seconds
+AverageHopCount: 9.912 hops
+AverageComputingRatio: 13.52%
+ComputingWaitingTime: 2.238 seconds
+AverageEndingReward: 0.6028727875571546
+StateAttackApplyCount: 857
+StateAttackApplyRate: 50.47%
+StateAttackDecisionBiasRate: 65.23%
+StateAttackTargetHitRate: 29.87%
+StateAttackAvgPolicyValueDrop: 0.023254
+StateAttackAvgTargetValueGap: 0.023972
+StateAttackAvgPerturbationL2: 0.767185
+StateAttackAvgPerturbationLInf: 0.356147
+====== step 855 ======
+====== 2026-04-26 14:08:23 ======
+PacketLossRate: 15.33%
+NetworkThroughput: 865.130 Mbps
+BandwidthUtilization: 0.65%
+AvgPacketNodeVisits: 13.712
+CumulativeReward: 6.092060
+AverageInferenceTime: 0.173 ms
+AverageE2eDelay: 2.715 seconds
+AverageHopCount: 11.853 hops
+AverageComputingRatio: 14.17%
+ComputingWaitingTime: 2.234 seconds
+AverageEndingReward: 0.663459374531174
+StateAttackApplyCount: 1001
+StateAttackApplyRate: 49.51%
+StateAttackDecisionBiasRate: 65.23%
+StateAttackTargetHitRate: 29.87%
+StateAttackAvgPolicyValueDrop: 0.022561
+StateAttackAvgTargetValueGap: 0.023879
+StateAttackAvgPerturbationL2: 0.789058
+StateAttackAvgPerturbationLInf: 0.374761
+====== step 860 ======
+====== 2026-04-26 14:08:36 ======
+PacketLossRate: 14.07%
+NetworkThroughput: 661.678 Mbps
+BandwidthUtilization: 0.66%
+AvgPacketNodeVisits: 11.345
+CumulativeReward: 3.859048
+AverageInferenceTime: 0.168 ms
+AverageE2eDelay: 2.881 seconds
+AverageHopCount: 10.328 hops
+AverageComputingRatio: 15.69%
+ComputingWaitingTime: 2.359 seconds
+AverageEndingReward: 0.7483092752334174
+StateAttackApplyCount: 918
+StateAttackApplyRate: 51.14%
+StateAttackDecisionBiasRate: 63.40%
+StateAttackTargetHitRate: 31.70%
+StateAttackAvgPolicyValueDrop: 0.020795
+StateAttackAvgTargetValueGap: 0.019902
+StateAttackAvgPerturbationL2: 0.788836
+StateAttackAvgPerturbationLInf: 0.380741
+====== step 865 ======
+====== 2026-04-26 14:08:50 ======
+PacketLossRate: 13.25%
+NetworkThroughput: 611.801 Mbps
+BandwidthUtilization: 0.68%
+AvgPacketNodeVisits: 13.273
+CumulativeReward: 4.503779
+AverageInferenceTime: 0.136 ms
+AverageE2eDelay: 2.874 seconds
+AverageHopCount: 10.916 hops
+AverageComputingRatio: 16.20%
+ComputingWaitingTime: 2.397 seconds
+AverageEndingReward: 0.7524871951155794
+StateAttackApplyCount: 1027
+StateAttackApplyRate: 50.62%
+StateAttackDecisionBiasRate: 63.19%
+StateAttackTargetHitRate: 32.13%
+StateAttackAvgPolicyValueDrop: 0.021732
+StateAttackAvgTargetValueGap: 0.027388
+StateAttackAvgPerturbationL2: 0.791267
+StateAttackAvgPerturbationLInf: 0.379453
+====== step 870 ======
+====== 2026-04-26 14:09:03 ======
+PacketLossRate: 14.69%
+NetworkThroughput: 567.000 Mbps
+BandwidthUtilization: 0.62%
+AvgPacketNodeVisits: 12.929
+CumulativeReward: 4.755013
+AverageInferenceTime: 0.160 ms
+AverageE2eDelay: 2.826 seconds
+AverageHopCount: 11.107 hops
+AverageComputingRatio: 15.09%
+ComputingWaitingTime: 2.370 seconds
+AverageEndingReward: 0.7630488535032606
+StateAttackApplyCount: 959
+StateAttackApplyRate: 49.31%
+StateAttackDecisionBiasRate: 61.73%
+StateAttackTargetHitRate: 27.95%
+StateAttackAvgPolicyValueDrop: 0.021940
+StateAttackAvgTargetValueGap: 0.018885
+StateAttackAvgPerturbationL2: 0.786112
+StateAttackAvgPerturbationLInf: 0.374315
+====== step 875 ======
+====== 2026-04-26 14:09:17 ======
+PacketLossRate: 12.95%
+NetworkThroughput: 527.705 Mbps
+BandwidthUtilization: 0.62%
+AvgPacketNodeVisits: 12.941
+CumulativeReward: 0.876226
+AverageInferenceTime: 0.141 ms
+AverageE2eDelay: 2.931 seconds
+AverageHopCount: 10.975 hops
+AverageComputingRatio: 15.19%
+ComputingWaitingTime: 2.482 seconds
+AverageEndingReward: 0.7196534982226442
+StateAttackApplyCount: 935
+StateAttackApplyRate: 50.05%
+StateAttackDecisionBiasRate: 63.74%
+StateAttackTargetHitRate: 27.38%
+StateAttackAvgPolicyValueDrop: 0.020364
+StateAttackAvgTargetValueGap: 0.019952
+StateAttackAvgPerturbationL2: 0.822078
+StateAttackAvgPerturbationLInf: 0.394685
+====== step 880 ======
+====== 2026-04-26 14:09:29 ======
+PacketLossRate: 14.96%
+NetworkThroughput: 602.704 Mbps
+BandwidthUtilization: 0.50%
+AvgPacketNodeVisits: 12.421
+CumulativeReward: 2.871426
+AverageInferenceTime: 0.122 ms
+AverageE2eDelay: 2.781 seconds
+AverageHopCount: 10.296 hops
+AverageComputingRatio: 13.24%
+ComputingWaitingTime: 2.363 seconds
+AverageEndingReward: 0.7446708612852453
+StateAttackApplyCount: 768
+StateAttackApplyRate: 47.67%
+StateAttackDecisionBiasRate: 61.46%
+StateAttackTargetHitRate: 29.95%
+StateAttackAvgPolicyValueDrop: 0.018866
+StateAttackAvgTargetValueGap: 0.023209
+StateAttackAvgPerturbationL2: 0.736934
+StateAttackAvgPerturbationLInf: 0.349332
+====== step 885 ======
+====== 2026-04-26 14:09:40 ======
+PacketLossRate: 19.23%
+NetworkThroughput: 467.937 Mbps
+BandwidthUtilization: 0.52%
+AvgPacketNodeVisits: 12.775
+CumulativeReward: 2.127726
+AverageInferenceTime: 0.124 ms
+AverageE2eDelay: 2.658 seconds
+AverageHopCount: 11.219 hops
+AverageComputingRatio: 13.52%
+ComputingWaitingTime: 2.218 seconds
+AverageEndingReward: 0.6771485895020151
+StateAttackApplyCount: 966
+StateAttackApplyRate: 51.71%
+StateAttackDecisionBiasRate: 63.66%
+StateAttackTargetHitRate: 30.75%
+StateAttackAvgPolicyValueDrop: 0.018356
+StateAttackAvgTargetValueGap: 0.028241
+StateAttackAvgPerturbationL2: 0.762336
+StateAttackAvgPerturbationLInf: 0.361860
+====== step 890 ======
+====== 2026-04-26 14:09:55 ======
+PacketLossRate: 14.58%
+NetworkThroughput: 552.739 Mbps
+BandwidthUtilization: 0.66%
+AvgPacketNodeVisits: 12.034
+CumulativeReward: 5.858954
+AverageInferenceTime: 0.146 ms
+AverageE2eDelay: 2.655 seconds
+AverageHopCount: 11.049 hops
+AverageComputingRatio: 15.74%
+ComputingWaitingTime: 2.214 seconds
+AverageEndingReward: 0.7611701511827619
+StateAttackApplyCount: 936
+StateAttackApplyRate: 49.16%
+StateAttackDecisionBiasRate: 64.32%
+StateAttackTargetHitRate: 32.59%
+StateAttackAvgPolicyValueDrop: 0.019313
+StateAttackAvgTargetValueGap: 0.020796
+StateAttackAvgPerturbationL2: 0.777413
+StateAttackAvgPerturbationLInf: 0.373182
+====== step 895 ======
+====== 2026-04-26 14:10:10 ======
+PacketLossRate: 16.00%
+NetworkThroughput: 800.568 Mbps
+BandwidthUtilization: 0.88%
+AvgPacketNodeVisits: 12.981
+CumulativeReward: 4.967535
+AverageInferenceTime: 0.156 ms
+AverageE2eDelay: 2.935 seconds
+AverageHopCount: 11.381 hops
+AverageComputingRatio: 16.76%
+ComputingWaitingTime: 2.379 seconds
+AverageEndingReward: 0.6148685780568973
+StateAttackApplyCount: 1081
+StateAttackApplyRate: 48.50%
+StateAttackDecisionBiasRate: 64.29%
+StateAttackTargetHitRate: 31.17%
+StateAttackAvgPolicyValueDrop: 0.019478
+StateAttackAvgTargetValueGap: 0.020592
+StateAttackAvgPerturbationL2: 0.804863
+StateAttackAvgPerturbationLInf: 0.383219
+====== step 900 ======
+====== 2026-04-26 14:10:26 ======
+PacketLossRate: 20.83%
+NetworkThroughput: 464.267 Mbps
+BandwidthUtilization: 0.93%
+AvgPacketNodeVisits: 15.151
+CumulativeReward: 2.491875
+AverageInferenceTime: 0.154 ms
+AverageE2eDelay: 2.865 seconds
+AverageHopCount: 12.596 hops
+AverageComputingRatio: 16.90%
+ComputingWaitingTime: 2.396 seconds
+AverageEndingReward: 0.5880266320832563
+StateAttackApplyCount: 1223
+StateAttackApplyRate: 50.60%
+StateAttackDecisionBiasRate: 62.06%
+StateAttackTargetHitRate: 31.07%
+StateAttackAvgPolicyValueDrop: 0.021102
+StateAttackAvgTargetValueGap: 0.031031
+StateAttackAvgPerturbationL2: 0.772378
+StateAttackAvgPerturbationLInf: 0.364587
+====== step 905 ======
+====== 2026-04-26 14:10:42 ======
+PacketLossRate: 18.34%
+NetworkThroughput: 780.128 Mbps
+BandwidthUtilization: 0.95%
+AvgPacketNodeVisits: 13.658
+CumulativeReward: 2.822419
+AverageInferenceTime: 0.135 ms
+AverageE2eDelay: 3.048 seconds
+AverageHopCount: 11.341 hops
+AverageComputingRatio: 17.78%
+ComputingWaitingTime: 2.398 seconds
+AverageEndingReward: 0.7089429417160379
+StateAttackApplyCount: 1183
+StateAttackApplyRate: 50.62%
+StateAttackDecisionBiasRate: 64.16%
+StateAttackTargetHitRate: 32.38%
+StateAttackAvgPolicyValueDrop: 0.018770
+StateAttackAvgTargetValueGap: 0.023516
+StateAttackAvgPerturbationL2: 0.763160
+StateAttackAvgPerturbationLInf: 0.351387
+====== step 910 ======
+====== 2026-04-26 14:10:57 ======
+PacketLossRate: 15.82%
+NetworkThroughput: 726.184 Mbps
+BandwidthUtilization: 0.79%
+AvgPacketNodeVisits: 12.241
+CumulativeReward: 3.462983
+AverageInferenceTime: 0.145 ms
+AverageE2eDelay: 2.927 seconds
+AverageHopCount: 11.391 hops
+AverageComputingRatio: 18.06%
+ComputingWaitingTime: 2.344 seconds
+AverageEndingReward: 0.8015753355510425
+StateAttackApplyCount: 1034
+StateAttackApplyRate: 48.87%
+StateAttackDecisionBiasRate: 63.93%
+StateAttackTargetHitRate: 30.66%
+StateAttackAvgPolicyValueDrop: 0.017446
+StateAttackAvgTargetValueGap: 0.020963
+StateAttackAvgPerturbationL2: 0.797508
+StateAttackAvgPerturbationLInf: 0.378614
+====== step 915 ======
+====== 2026-04-26 14:11:13 ======
+PacketLossRate: 17.39%
+NetworkThroughput: 699.036 Mbps
+BandwidthUtilization: 0.89%
+AvgPacketNodeVisits: 12.770
+CumulativeReward: 0.343668
+AverageInferenceTime: 0.159 ms
+AverageE2eDelay: 3.257 seconds
+AverageHopCount: 11.662 hops
+AverageComputingRatio: 18.38%
+ComputingWaitingTime: 2.650 seconds
+AverageEndingReward: 0.736385723576243
+StateAttackApplyCount: 1131
+StateAttackApplyRate: 50.49%
+StateAttackDecisionBiasRate: 65.96%
+StateAttackTargetHitRate: 33.78%
+StateAttackAvgPolicyValueDrop: 0.017465
+StateAttackAvgTargetValueGap: 0.020497
+StateAttackAvgPerturbationL2: 0.792227
+StateAttackAvgPerturbationLInf: 0.375788
+====== step 920 ======
+====== 2026-04-26 14:11:30 ======
+PacketLossRate: 21.34%
+NetworkThroughput: 959.855 Mbps
+BandwidthUtilization: 0.90%
+AvgPacketNodeVisits: 16.583
+CumulativeReward: 2.973787
+AverageInferenceTime: 0.156 ms
+AverageE2eDelay: 2.977 seconds
+AverageHopCount: 11.969 hops
+AverageComputingRatio: 14.81%
+ComputingWaitingTime: 2.324 seconds
+AverageEndingReward: 0.609362884362007
+StateAttackApplyCount: 1217
+StateAttackApplyRate: 49.98%
+StateAttackDecisionBiasRate: 63.52%
+StateAttackTargetHitRate: 31.64%
+StateAttackAvgPolicyValueDrop: 0.021751
+StateAttackAvgTargetValueGap: 0.029661
+StateAttackAvgPerturbationL2: 0.776779
+StateAttackAvgPerturbationLInf: 0.364703
+====== step 925 ======
+====== 2026-04-26 14:11:47 ======
+PacketLossRate: 19.57%
+NetworkThroughput: 583.848 Mbps
+BandwidthUtilization: 0.73%
+AvgPacketNodeVisits: 13.069
+CumulativeReward: 6.563852
+AverageInferenceTime: 0.151 ms
+AverageE2eDelay: 2.870 seconds
+AverageHopCount: 11.820 hops
+AverageComputingRatio: 15.60%
+ComputingWaitingTime: 2.306 seconds
+AverageEndingReward: 0.7104010828038932
+StateAttackApplyCount: 1006
+StateAttackApplyRate: 50.50%
+StateAttackDecisionBiasRate: 61.23%
+StateAttackTargetHitRate: 31.01%
+StateAttackAvgPolicyValueDrop: 0.016769
+StateAttackAvgTargetValueGap: 0.023470
+StateAttackAvgPerturbationL2: 0.736093
+StateAttackAvgPerturbationLInf: 0.341811
+====== step 930 ======
+====== 2026-04-26 14:12:01 ======
+PacketLossRate: 18.49%
+NetworkThroughput: 804.753 Mbps
+BandwidthUtilization: 0.64%
+AvgPacketNodeVisits: 14.840
+CumulativeReward: 5.837110
+AverageInferenceTime: 0.154 ms
+AverageE2eDelay: 2.892 seconds
+AverageHopCount: 10.933 hops
+AverageComputingRatio: 13.47%
+ComputingWaitingTime: 2.355 seconds
+AverageEndingReward: 0.6183857350807582
+StateAttackApplyCount: 1054
+StateAttackApplyRate: 51.09%
+StateAttackDecisionBiasRate: 63.85%
+StateAttackTargetHitRate: 32.07%
+StateAttackAvgPolicyValueDrop: 0.025231
+StateAttackAvgTargetValueGap: 0.031979
+StateAttackAvgPerturbationL2: 0.781576
+StateAttackAvgPerturbationLInf: 0.368548
+====== step 935 ======
+====== 2026-04-26 14:12:18 ======
+PacketLossRate: 15.45%
+NetworkThroughput: 530.261 Mbps
+BandwidthUtilization: 0.58%
+AvgPacketNodeVisits: 13.217
+CumulativeReward: 3.282432
+AverageInferenceTime: 0.155 ms
+AverageE2eDelay: 2.766 seconds
+AverageHopCount: 11.721 hops
+AverageComputingRatio: 14.40%
+ComputingWaitingTime: 2.269 seconds
+AverageEndingReward: 0.6898235361509472
+StateAttackApplyCount: 877
+StateAttackApplyRate: 48.48%
+StateAttackDecisionBiasRate: 64.42%
+StateAttackTargetHitRate: 33.18%
+StateAttackAvgPolicyValueDrop: 0.018652
+StateAttackAvgTargetValueGap: 0.026583
+StateAttackAvgPerturbationL2: 0.776979
+StateAttackAvgPerturbationLInf: 0.363656
+====== step 940 ======
+====== 2026-04-26 14:12:33 ======
+PacketLossRate: 17.52%
+NetworkThroughput: 597.648 Mbps
+BandwidthUtilization: 0.64%
+AvgPacketNodeVisits: 13.496
+CumulativeReward: 3.472520
+AverageInferenceTime: 0.147 ms
+AverageE2eDelay: 2.776 seconds
+AverageHopCount: 11.584 hops
+AverageComputingRatio: 13.29%
+ComputingWaitingTime: 2.319 seconds
+AverageEndingReward: 0.6741285884869107
+StateAttackApplyCount: 962
+StateAttackApplyRate: 48.37%
+StateAttackDecisionBiasRate: 62.99%
+StateAttackTargetHitRate: 32.64%
+StateAttackAvgPolicyValueDrop: 0.020818
+StateAttackAvgTargetValueGap: 0.032101
+StateAttackAvgPerturbationL2: 0.755756
+StateAttackAvgPerturbationLInf: 0.354741
+====== step 945 ======
+====== 2026-04-26 14:12:48 ======
+PacketLossRate: 18.03%
+NetworkThroughput: 548.287 Mbps
+BandwidthUtilization: 0.62%
+AvgPacketNodeVisits: 13.669
+CumulativeReward: 5.367648
+AverageInferenceTime: 0.165 ms
+AverageE2eDelay: 2.702 seconds
+AverageHopCount: 10.550 hops
+AverageComputingRatio: 14.17%
+ComputingWaitingTime: 2.165 seconds
+AverageEndingReward: 0.627637852346768
+StateAttackApplyCount: 873
+StateAttackApplyRate: 48.64%
+StateAttackDecisionBiasRate: 62.43%
+StateAttackTargetHitRate: 32.07%
+StateAttackAvgPolicyValueDrop: 0.019638
+StateAttackAvgTargetValueGap: 0.035992
+StateAttackAvgPerturbationL2: 0.741306
+StateAttackAvgPerturbationLInf: 0.357106
+====== step 950 ======
+====== 2026-04-26 14:13:06 ======
+PacketLossRate: 17.19%
+NetworkThroughput: 528.108 Mbps
+BandwidthUtilization: 0.68%
+AvgPacketNodeVisits: 16.051
+CumulativeReward: 6.272060
+AverageInferenceTime: 0.175 ms
+AverageE2eDelay: 2.935 seconds
+AverageHopCount: 11.019 hops
+AverageComputingRatio: 13.61%
+ComputingWaitingTime: 2.419 seconds
+AverageEndingReward: 0.6065554366783679
+StateAttackApplyCount: 995
+StateAttackApplyRate: 50.15%
+StateAttackDecisionBiasRate: 63.62%
+StateAttackTargetHitRate: 30.45%
+StateAttackAvgPolicyValueDrop: 0.022093
+StateAttackAvgTargetValueGap: 0.036048
+StateAttackAvgPerturbationL2: 0.768815
+StateAttackAvgPerturbationLInf: 0.364070
+====== step 955 ======
+====== 2026-04-26 14:13:19 ======
+PacketLossRate: 23.08%
+NetworkThroughput: 546.061 Mbps
+BandwidthUtilization: 0.55%
+AvgPacketNodeVisits: 12.643
+CumulativeReward: 0.017555
+AverageInferenceTime: 0.149 ms
+AverageE2eDelay: 2.811 seconds
+AverageHopCount: 9.900 hops
+AverageComputingRatio: 13.75%
+ComputingWaitingTime: 2.279 seconds
+AverageEndingReward: 0.5573817041979482
+StateAttackApplyCount: 848
+StateAttackApplyRate: 48.99%
+StateAttackDecisionBiasRate: 62.15%
+StateAttackTargetHitRate: 30.54%
+StateAttackAvgPolicyValueDrop: 0.026924
+StateAttackAvgTargetValueGap: 0.032839
+StateAttackAvgPerturbationL2: 0.809153
+StateAttackAvgPerturbationLInf: 0.385949
+====== step 960 ======
+====== 2026-04-26 14:13:30 ======
+PacketLossRate: 18.60%
+NetworkThroughput: 515.395 Mbps
+BandwidthUtilization: 0.61%
+AvgPacketNodeVisits: 9.788
+CumulativeReward: 4.185780
+AverageInferenceTime: 0.159 ms
+AverageE2eDelay: 2.859 seconds
+AverageHopCount: 9.029 hops
+AverageComputingRatio: 14.58%
+ComputingWaitingTime: 2.441 seconds
+AverageEndingReward: 0.7377789607773579
+StateAttackApplyCount: 762
+StateAttackApplyRate: 49.67%
+StateAttackDecisionBiasRate: 63.91%
+StateAttackTargetHitRate: 31.23%
+StateAttackAvgPolicyValueDrop: 0.017902
+StateAttackAvgTargetValueGap: 0.024461
+StateAttackAvgPerturbationL2: 0.789353
+StateAttackAvgPerturbationLInf: 0.382849
+====== step 965 ======
+====== 2026-04-26 14:13:47 ======
+PacketLossRate: 15.75%
+NetworkThroughput: 619.674 Mbps
+BandwidthUtilization: 0.78%
+AvgPacketNodeVisits: 14.000
+CumulativeReward: 4.104590
+AverageInferenceTime: 0.163 ms
+AverageE2eDelay: 2.657 seconds
+AverageHopCount: 9.626 hops
+AverageComputingRatio: 13.98%
+ComputingWaitingTime: 2.210 seconds
+AverageEndingReward: 0.6642327905272988
+StateAttackApplyCount: 1010
+StateAttackApplyRate: 51.58%
+StateAttackDecisionBiasRate: 61.19%
+StateAttackTargetHitRate: 29.50%
+StateAttackAvgPolicyValueDrop: 0.020447
+StateAttackAvgTargetValueGap: 0.043051
+StateAttackAvgPerturbationL2: 0.788794
+StateAttackAvgPerturbationLInf: 0.368969
+====== step 970 ======
+====== 2026-04-26 14:14:00 ======
+PacketLossRate: 15.83%
+NetworkThroughput: 594.731 Mbps
+BandwidthUtilization: 0.55%
+AvgPacketNodeVisits: 11.532
+CumulativeReward: 3.535697
+AverageInferenceTime: 0.148 ms
+AverageE2eDelay: 2.811 seconds
+AverageHopCount: 9.564 hops
+AverageComputingRatio: 13.15%
+ComputingWaitingTime: 2.329 seconds
+AverageEndingReward: 0.6690034927708165
+StateAttackApplyCount: 761
+StateAttackApplyRate: 49.74%
+StateAttackDecisionBiasRate: 62.16%
+StateAttackTargetHitRate: 33.77%
+StateAttackAvgPolicyValueDrop: 0.020950
+StateAttackAvgTargetValueGap: 0.025525
+StateAttackAvgPerturbationL2: 0.781216
+StateAttackAvgPerturbationLInf: 0.376252
+====== step 975 ======
+====== 2026-04-26 14:14:14 ======
+PacketLossRate: 22.22%
+NetworkThroughput: 614.389 Mbps
+BandwidthUtilization: 0.61%
+AvgPacketNodeVisits: 12.787
+CumulativeReward: 4.694044
+AverageInferenceTime: 0.155 ms
+AverageE2eDelay: 2.707 seconds
+AverageHopCount: 10.490 hops
+AverageComputingRatio: 13.75%
+ComputingWaitingTime: 2.170 seconds
+AverageEndingReward: 0.6187352496565441
+StateAttackApplyCount: 868
+StateAttackApplyRate: 50.41%
+StateAttackDecisionBiasRate: 61.41%
+StateAttackTargetHitRate: 29.72%
+StateAttackAvgPolicyValueDrop: 0.025199
+StateAttackAvgTargetValueGap: 0.036939
+StateAttackAvgPerturbationL2: 0.771981
+StateAttackAvgPerturbationLInf: 0.365291
+====== step 980 ======
+====== 2026-04-26 14:14:28 ======
+PacketLossRate: 17.83%
+NetworkThroughput: 705.825 Mbps
+BandwidthUtilization: 0.59%
+AvgPacketNodeVisits: 12.863
+CumulativeReward: 3.445997
+AverageInferenceTime: 0.163 ms
+AverageE2eDelay: 2.696 seconds
+AverageHopCount: 10.651 hops
+AverageComputingRatio: 13.38%
+ComputingWaitingTime: 2.174 seconds
+AverageEndingReward: 0.6464009630993744
+StateAttackApplyCount: 917
+StateAttackApplyRate: 51.20%
+StateAttackDecisionBiasRate: 63.14%
+StateAttackTargetHitRate: 29.99%
+StateAttackAvgPolicyValueDrop: 0.024094
+StateAttackAvgTargetValueGap: 0.030520
+StateAttackAvgPerturbationL2: 0.768691
+StateAttackAvgPerturbationLInf: 0.365391
+====== step 985 ======
+====== 2026-04-26 14:14:42 ======
+PacketLossRate: 15.56%
+NetworkThroughput: 554.172 Mbps
+BandwidthUtilization: 0.66%
+AvgPacketNodeVisits: 13.028
+CumulativeReward: 4.806349
+AverageInferenceTime: 0.154 ms
+AverageE2eDelay: 2.812 seconds
+AverageHopCount: 11.544 hops
+AverageComputingRatio: 15.28%
+ComputingWaitingTime: 2.355 seconds
+AverageEndingReward: 0.7164998338325652
+StateAttackApplyCount: 948
+StateAttackApplyRate: 48.27%
+StateAttackDecisionBiasRate: 61.92%
+StateAttackTargetHitRate: 31.86%
+StateAttackAvgPolicyValueDrop: 0.021829
+StateAttackAvgTargetValueGap: 0.026982
+StateAttackAvgPerturbationL2: 0.815255
+StateAttackAvgPerturbationLInf: 0.384122
+====== step 990 ======
+====== 2026-04-26 14:14:58 ======
+PacketLossRate: 20.69%
+NetworkThroughput: 481.647 Mbps
+BandwidthUtilization: 0.73%
+AvgPacketNodeVisits: 15.296
+CumulativeReward: 3.989342
+AverageInferenceTime: 0.163 ms
+AverageE2eDelay: 2.806 seconds
+AverageHopCount: 12.009 hops
+AverageComputingRatio: 14.63%
+ComputingWaitingTime: 2.370 seconds
+AverageEndingReward: 0.6150142159189748
+StateAttackApplyCount: 1147
+StateAttackApplyRate: 50.15%
+StateAttackDecisionBiasRate: 61.55%
+StateAttackTargetHitRate: 32.52%
+StateAttackAvgPolicyValueDrop: 0.018550
+StateAttackAvgTargetValueGap: 0.030667
+StateAttackAvgPerturbationL2: 0.773836
+StateAttackAvgPerturbationLInf: 0.358551
+====== step 995 ======
+====== 2026-04-26 14:15:14 ======
+PacketLossRate: 16.42%
+NetworkThroughput: 585.674 Mbps
+BandwidthUtilization: 0.67%
+AvgPacketNodeVisits: 14.246
+CumulativeReward: 5.444283
+AverageInferenceTime: 0.160 ms
+AverageE2eDelay: 2.835 seconds
+AverageHopCount: 12.536 hops
+AverageComputingRatio: 14.12%
+ComputingWaitingTime: 2.252 seconds
+AverageEndingReward: 0.7145532197380801
+StateAttackApplyCount: 969
+StateAttackApplyRate: 50.81%
+StateAttackDecisionBiasRate: 61.40%
+StateAttackTargetHitRate: 29.21%
+StateAttackAvgPolicyValueDrop: 0.018149
+StateAttackAvgTargetValueGap: 0.029661
+StateAttackAvgPerturbationL2: 0.735063
+StateAttackAvgPerturbationLInf: 0.344471
+====== step 1000 ======
+====== 2026-04-26 14:15:29 ======
+PacketLossRate: 19.85%
+NetworkThroughput: 471.015 Mbps
+BandwidthUtilization: 0.67%
+AvgPacketNodeVisits: 12.750
+CumulativeReward: 2.015435
+AverageInferenceTime: 0.163 ms
+AverageE2eDelay: 2.799 seconds
+AverageHopCount: 10.376 hops
+AverageComputingRatio: 14.91%
+ComputingWaitingTime: 2.371 seconds
+AverageEndingReward: 0.6729076602260518
+StateAttackApplyCount: 961
+StateAttackApplyRate: 50.74%
+StateAttackDecisionBiasRate: 60.56%
+StateAttackTargetHitRate: 28.72%
+StateAttackAvgPolicyValueDrop: 0.026186
+StateAttackAvgTargetValueGap: 0.037882
+StateAttackAvgPerturbationL2: 0.752395
+StateAttackAvgPerturbationLInf: 0.355046
